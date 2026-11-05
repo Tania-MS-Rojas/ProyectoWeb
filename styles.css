@@ -42,6 +42,30 @@ select {
     display: none;
 }
 
+.carrito {
+    width: 2.1rem;
+    height: auto;
+    margin-top: 0.5rem;
+    border: none;
+    margin-bottom: 0;
+}
+
+
+.caja_contador {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+
+}
+
+#contador {
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    position: absolute;
+    top: -1.9rem;
+}
+
 
 /*---------------Barra de Navegación Media Queries-------------*/
 
@@ -51,14 +75,7 @@ select {
     }
 }
 
-
-@media (max-width: 768px) {
-    a {
-        font-size: 1.4rem;
-    }
-}
-
-@media (max-width: 600px) {
+@media (max-width: 940px) {
 
     nav {
         display: none;    
@@ -79,8 +96,23 @@ select {
 
     .nav2 {
         background-color: orangered;
+        display: flex;
+        justify-content: space-between;
     }
 
+    .carrito {
+        margin-right: 0.5rem;
+    }
+
+    .caja_contador {
+        margin-right: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    a {
+        font-size: 1.4rem;
+    }
 }
 
 
@@ -249,7 +281,7 @@ footer {
 
 .derechos {
     grid-column: 1 /4;
-   margin-top: 0.7rem;
+    margin-top: 0.7rem;
 }
 
 
@@ -365,7 +397,7 @@ footer img {
 
 /*---------------------------------------------Botones---------------------------------*/
 
-.boton {
+.boton, .boton2, .boton3 {
     color: white;
     font-weight: bold;
     font-size: 1.2rem;
@@ -375,6 +407,10 @@ footer img {
     cursor: pointer;
     padding: 0.4rem 1rem;
     margin-top: 1rem;
+}
+
+.boton:active, .boton2:active, .boton3:active {
+    background-color: rgb(232, 161, 135);
 }
 
 /*------------------Botón Media Queries----------------------------*/

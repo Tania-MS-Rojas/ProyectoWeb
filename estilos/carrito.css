@@ -1,0 +1,16 @@
+.carrito_icono {
+    width: 13rem;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+h1 {
+    font-size: 4rem;
+    text-align: center;
+}
+
+.header_secciones {
+    padding-left: 0;
+    padding-right: 4rem;
+}
+

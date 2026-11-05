@@ -1,0 +1,132 @@
+[
+    {"id": "1", 
+    "nombre": "Lobex", 
+    "precio": 45000, 
+    "imagen": "../imagenes/Lobex.png"
+    },
+
+    {"id": "2", 
+    "nombre": "Lobex Ultra", 
+    "precio": 55000, 
+    "imagen": "../imagenes/Lobex Ultra.png"},
+
+    {"id": "3", 
+    "nombre": "Lobato", 
+    "precio": 9000, 
+    "imagen": "../imagenes/Lobato.png"},
+
+    {"id": "4", 
+    "nombre": "Shampoo y Acondicionador 2 en 1 - Neutro", 
+    "precio": 5000, 
+    "imagen": "../imagenes/1- Champú Claro de Luna Neutro.png",
+    "alt": "Champú Neutro Claro de Luna",
+    "descripcion": "Presentamos nuestro nuevo shampoo 2 en 1, limpia y acondiciona tu pelaje. No deja la sensación de grasitud o   sequedad de los productos humanos, está especialmente diseñado para pelaje lobuno.\nSi las fragancias de productos humanos te resultan muy fuertes o poco agradables durante tu conversión, presentamos la versión sin aroma."
+    },
+
+    {"id": "5", 
+    "nombre": "Shampoo Aires del Bosque", 
+    "precio": 5000, 
+    "imagen": "../imagenes/2- Champú Claro de Luna, Aires del Bosque.png",
+    "alt": "Champú Claro de Luna, aroma Aires del Bosque",
+    "descripcion": "Presentamos nuestro nuevo shampoo 2 en 1, limpia y acondiciona tu pelaje. No deja la sensación de grasitud o sequedad de los productos humanos, está especialmente diseñado para pelaje lobuno.\nSi las fragancias de productos humanos te resultan muy fuertes o poco agradables durante tu conversión, presentamos la versión <em>Aires del Bosque</em>, con un aroma delicado y persistente."
+    },
+
+    {"id": "6", 
+    "nombre": "Cepillo", 
+    "precio": 6000, 
+    "imagen": "../imagenes/3- Cepillo Claro de Luna para Lobos.png",
+    "alt": "Cepillo Claro de Luna",
+    "descripcion": "El pelaje lobuno no es como cualquiera. Si se usa un cepillo inadecuado se encrespa o electrifica con facilidad. Es por eso que presentamos nuestro cepillo fabricado con cerdas suaves, que desenredan y eliminan los pelos muertos. \nIdeal para un pelaje fuerte y saludable."
+    },
+
+    {"id": "7", 
+    "nombre": "Rodillo Quitapelos", 
+    "precio": 6000, 
+    "imagen": "../imagenes/4- Rodillo Antipelos Claro de Luna.png",
+    "alt": "Rodillo quitapelos con repuesto",
+    "descripcion": "¿Cada vez que te convertís dejás pelos por toda la casa? Presentamos nuestro rodillo quitapelos. Elimina el pelo y la pelusa de tu ropa, muebles y superficies. Con repuesto de 60 hojas"
+    },
+
+    {"id": "8", 
+    "nombre": "Pipeta Antipulgas", 
+    "precio": 8000, 
+    "imagen": "../imagenes/5- Pipeta antipulgas Claro de Luna para hombres lobo.png",
+    "alt": "Pipeta Antipulgas de fácil aplicación",
+    "descripcion": "Elimina pulgas y previene su reaparición. Fácil aplicación. Acción rápida."
+    },
+
+    {"id": "9", 
+    "nombre": "Cepillo de Dientes", 
+    "precio": 4000, 
+    "imagen": "../imagenes/6- Cepillo de Dientes Claro de Luna.png",
+    "alt": "Cepillo de Dientes Claro de Luna",
+    "descripcion": "La dentadura lobuna requiere de un cuidado especial, es por eso que presentamos nuestro cepillo de dientes especialmente adaptado para vos. Con cerdas suaves, protegen el esmalte y proporcionan una limpieza profunda. \nCuida tu sonrisa tan fuerte como tu instinto."
+    },
+
+    {"id": "10", 
+    "nombre": "Cortauñas", 
+    "precio": 8000, 
+    "imagen": "../imagenes/7- Cortauñas Claro de Luna.png",
+    "alt": "Cortauñas para garras y uñas",
+    "descripcion": "Los productos humanos no son suficiente a la hora de cortar las garras, es por eso que presentamos el cortauñas <em>Claro de Luna</em>, diseñado con acero inoxidable de alta resistencia. Proporciona un corte preciso y seguro."
+    },
+
+    {"id": "11", 
+    "nombre": "Cuenco Comedero", 
+    "precio": 10000, 
+    "imagen": "../imagenes/8- Comedero Lobo Claro de Luna.png",
+    "alt": "Cuenco comedero Claro de Luna",
+    "descripcion": "Cuenco comedero para los días de conversión. Confeccionado con un material altamente resistente y duradero."
+    },
+
+    {"id": "12", 
+    "nombre": "Cuenco Bebedero", 
+    "precio": 10000, 
+    "imagen": "../imagenes/9- Bebedero Claro de Luna con Lobo.png",
+    "alt": "Cuenco bebedero Claro de Luna",
+    "descripcion": "Cuenco bebedero para los días de conversión. Confeccionado con un material altamente resistente y duradero. \nTu agua más fresca todos los días."
+    },
+
+    {"id": "13", 
+    "nombre": "Juguete Mordedor", 
+    "precio": 10000, 
+    "variantes":["Hueso", "Luna", "Pata de pollo", "Palo"], 
+    "imagen": 
+        ["../imagenes/10-a Juguete mordedor (Hueso) Claro de Luna.png",
+        "../imagenes/10-b Juguete Mordedor (Luna) Claro de Luna.png",
+        "../imagenes/10-c Juguete mordedor (Pata de pollo) Claro de Luna.png",
+        "../imagenes/10-d Juguete Mordedor (Palo) Claro de Luna.png"
+        ],
+    "alt": 
+        ["Juguete mordedor forma de hueso",
+        "Juguete mordedor forma de luna",
+        "Juguete mordedor forma de pata de pollo",
+        "Juguete mordedor forma de palo/rama"
+        ], 
+    "descripcion": "Juguete mordedor con varias formas, realizado con caucho de alta resistencia. Ayuda a reducir la ansiedad. \nEn formas de hueso, luna, pata de pollo y palo."   
+    },
+
+    {"id": "14", 
+    "nombre": "Cobertor Antidesgarro", 
+    "precio": 25000, 
+    "variantes":["1 cuerpo", "2 cuerpos", "3 cuerpos"],
+    "imagen": 
+        ["../imagenes/11-e Cobertor Antidesgarro para sofá 1 cuerpo.png",
+        "../imagenes/11-a Cobertor Antidesgarro Claro de Luna (2 cuerpos).png",
+        "../imagenes/11-c Cobertor Anti Desgarro para Sofá de Tres Cuerpos.png",
+        "../imagenes/11-b Sofá con cobertor.png",
+        "../imagenes/11-f Sofá con Cobertor (1 cuerpo).png",
+        "../imagenes/11-d Sofá con cobertor (3 cuerpos).png"
+        ],
+    "alt": 
+        ["Cobertor antidesgarro para sillón de dos cuerpos",
+        "Sillón de dos cuerpos con cobertor",
+        "Cobertor antidesgarro para sillón de tres cuerpos",
+        "Sillón de tres cuerpos con cobertor",
+        "Cobertor antidesgarro para sillón de un cuerpo",
+        "Sillón de un cuerpo con cobertor"
+        ],
+    "descripcion": "Cobertor antidesgarro para sillones. Tejido de alta durabilidad en color arena. Alta resistencia al desgarro. Fácil colocación y lavado. Para sillones de uno, dos y tres cuerpos."
+    }
+
+]

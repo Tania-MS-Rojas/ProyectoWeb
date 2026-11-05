@@ -8,6 +8,7 @@
     text-align: center;
 }
 
+
 /*--------------Texto Media Queries-----------*/
 
 @media (max-width: 1600px) {
@@ -277,5 +278,13 @@ td {
 @media (max-width: 360px) {
     td {
         font-size: 0.85rem;
+    }
+
+    h3 {
+        text-align: center;
+    }
+
+    .titulo_lista {
+        text-align: center;
     }
 }

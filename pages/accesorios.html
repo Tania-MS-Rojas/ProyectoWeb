@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../estilos/accesorios.css">
+<script src="../javascript/accesorios.js" defer></script>
+<title>El Licántropo</title>
+</head>
+
+<body>
+    <!-------------------------------------------------HEADER Y NAV---------------------------------------------------------->
+    <header class="header_secciones">
+        <h1>Accesorios</h1>
+    </header>
+    <nav>
+        <ul class="menu">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="accesorios.html">Accesorios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="carrito.html"><img src="../iconos/carrito blanco.png" class="carrito" alt="Carrito"><div class="caja_contador"><span id="contador">0</span></div></a></li>
+        </ul>
+    </nav>
+
+    <div class="nav2">
+        <select name="menu" onchange="location = this.value;">
+            <option value=""> ☰ </option>
+            <option value="../index.html">Inicio</option>
+            <option value="nosotros.html">Nosotros</option>
+            <option value="productos.html">Productos</option>
+            <option value="servicios.html">Servicios</option>
+            <option value="accesorios.html">Accesorios</option>
+            <option value="contacto.html">Contacto</option>
+        </select>
+
+        <a href="./pages/carrito.html"><img src="../iconos/carrito blanco.png" class="carrito" alt="Carrito"><div class="caja_contador"><span id="contador">0</span></div></a>
+    </div>
+
+        <!------------------------------------------------------MAIN--------------------------------------------------------------->
+
+    <main>
+
+        <div id="contenedor-productos"></div>
+
+        <!--
+        <section class="accesorios">
+
+            <img src="../imagenes/1- Champú Claro de Luna Neutro.png" alt="Champú Neutro Claro de Luna" class="acc_foto1">
+
+            <div class="accesorio">
+                <h3>Shampoo y Acondicionador 2 en 1 - Neutro</h3>
+                <p>Presentamos nuestro nuevo shampoo 2 en 1, limpia y acondiciona tu pelaje. No deja la sensación de grasitud o sequedad de los productos humanos, está especialmente diseñado para pelaje lobuno.<br>
+                Si los aromas de productos humanos te resultan muy fuertes o poco agradables durante tu conversión, presentamos la versión sin aroma.</p>
+
+                <p class="span1"> $5000</p>
+                <button type="button" class="boton" data-id="4" data-nombre="Champú Neutro" data-precio="5000">Comprar</button>
+            </div>
+
+
+
+            <img src="../imagenes/2- Champú Claro de Luna, Aires del Bosque.png" alt="Champú Claro de Luna, aroma Aires del Bosque" class="acc_foto2">
+
+            <div class="accesorio">
+                <h3>Shampoo y Acondicionador 2 en 1 - Aires del Bosque</h3>
+                <p>Presentamos nuestro nuevo shampoo 2 en 1, limpia y acondiciona tu pelaje. No deja la sensación de grasitud o sequedad de los productos humanos, está especialmente diseñado para pelaje lobuno.<br>
+                Si los aromas de productos humanos te resultan muy fuertes o poco agradables durante tu conversión, presentamos la versión Aires del Bosque, con un aroma delicado y persistente.</p>
+
+                <p class="span1"> $5000</p>
+                <button type="button" class="boton" data-id="5" data-nombre="Champú Aires del Bosque" data-precio="5000">Comprar</button>
+            </div>
+
+
+
+            <img src="../imagenes/3- Cepillo Claro de Luna para Lobos.png" alt="Cepillo Claro de Luna" class="acc_foto3">
+
+            <div class="accesorio">
+                <h3>Cepillo Claro de Luna</h3>
+                <p>El pelaje lobuno no es como cualquiera. Si se usa un cepillo inadecuado se encrespa o electrifica con facilidad. Es por eso que presentamos nuestro cepillo fabricado con cerdas suaves, que desenredan y eliminan los pelos muertos.<br> Ideal para un pelaje fuerte y saludable.</p>
+
+                <p class="span1"> $6000</p>
+                <button type="button" class="boton" data-id="6" data-nombre="Cepillo" data-precio="6000">Comprar</button>
+            </div>
+
+
+
+            <img src="../imagenes/4- Rodillo Antipelos Claro de Luna.png" alt="Rodillo Quitapelos" class="acc_foto4">
+
+            <div class="accesorio">
+                <h3>Cepillo Antipelos Claro de Luna</h3>
+                <p>¿Cada vez que te convertís dejás pelos por toda la casa? Presentamos nuestro rodillo antipelos. Elimina el pelo y la pelusa de tu ropa, muebles y superficies. Con repuesto de 60 hojas.</p>
+
+                <p class="span1"> $6000</p>
+                <button type="button" class="boton" data-id="7" data-nombre="Rodillo Antipelos" data-precio="6000">Comprar</button>
+            </div>
+
+
+
+            <img src="../imagenes/5- Pipeta antipulgas Claro de Luna para hombres lobo.png" alt="Pipeta Antipulgas" class="acc_foto5">
+
+            <div class="accesorio">
+                <h3>Pipeta Antipulgas Claro de Luna</h3>
+                <p>Elimina pulgas y previene su reaparición. Fácil aplicación. Acción rápida.</p>
+
+                <p class="span1"> $8000</p>
+                <button type="button" class="boton" data-id="8" data-nombre="Pipeta Antipulgas" data-precio="8000">Comprar</button>
+            </div>
+
+
+
+            <img src="../imagenes/6- Cepillo de Dientes Claro de Luna.png" alt="Cepillo de Dientes Claro de Luna" class="acc_foto6">
+
+            <div class="accesorio">
+                <h3>Cepillo de Dientes Claro de Luna</h3>
+                <p>La dentadura lobuna requiere de un cuidado especial, es por eso que presentamos nuestro cepillo de dientes especialmente adaptado para vos. Con cerdas suaves, protegen el esmalte y proporcionan una limpieza profunda. 
+                <br>Cuida tu sonrisa tan fuerte como tu instinto.
+                </p>
+
+                <p class="span1"> $4000</p>
+                <button type="button" class="boton" data-id="9" data-nombre="Cepillo de Dientes" data-precio="4000">Comprar</button>
+            </div>
+
+
+
+            <img src="../imagenes/7- Cortauñas Claro de Luna.png" alt="Cortauñas Claro de Luna" class="acc_foto7">
+
+            <div class="accesorio">
+                <h3>Cortauñas Claro de Luna</h3>
+                <p>Los productos humanos no son suficiente a la hora de cortar las garras, es por eso que presentamos el cortauñas Claro de Luna, diseñado con acero inoxidable de alta resistencia, proporcionando un corte preciso y seguro.
+                </p>
+
+                <p class="span1"> $8000</p>
+                <button type="button" class="boton" data-id="10" data-nombre="Cortauñas" data-precio="8000">Comprar</button>
+            </div>
+
+
+
+             <img src="../imagenes/8- Comedero Lobo Claro de Luna.png" alt="Cuenco comedero Claro de Luna" class="acc_foto8">
+
+            <div class="accesorio">
+                <h3>Cuenco comedero Claro de Luna</h3>
+                <p>Cuenco comedero para los días de conversión. Confeccionado con un materail áltamente resistente y duradero.
+                </p>
+
+                <p class="span1"> $10000</p>
+                <button type="button" class="boton" data-id="11" data-nombre="Cuenco Comedero" data-precio="10000">Comprar</button>
+            </div>
+
+
+
+            <img src="../imagenes/9- Bebedero Claro de Luna con Lobo.png" alt="Cuenco bebedero Claro de Luna" class="acc_foto9">
+
+            <div class="accesorio">
+                <h3>Cuenco bebedero Claro de Luna</h3>
+                <p>Cuenco bebedero para los días de conversión. Confeccionado con un materail áltamente resistente y duradero.
+                <br>Tu agua más fresca todos los días.
+                </p>
+
+                <p class="span1"> $10000</p>
+                <button type="button" class="boton" data-id="12" data-nombre="Cuenco Bebedero" data-precio="10000">Comprar</button>
+            </div>
+
+
+
+            <div class="fotos_accesorio10">
+                <img src="../imagenes/10-a Juguete mordedor (Hueso) Claro de Luna.png" alt="Juguete mordedor forma de hueso" class="acc_foto10a">
+                <img src="../imagenes/10-b Juguete Mordedor (Luna) Claro de Luna.png" alt="Juguete mordedor forma de luna" class="acc_foto10b">
+                <img src="../imagenes/10-c Juguete mordedor (Pata de pollo) Claro de Luna.png" alt="Juguete mordedor forma de pata de pollo" class="acc_foto10c">
+                <img src="../imagenes/10-d Juguete Mordedor (Palo) Claro de Luna.png" alt="Juguete mordedor forma de palo" class="acc_foto10d">
+            </div>
+
+            <div class="accesorio">
+                <h3>Juguete Mordedor Claro de Luna</h3>
+                <p>Juguete mordedor con varias formas, realizado con caucho de alta resistencia. Ayuda a reducir la ansiedad.
+                    En formas de hueso, luna, pata de pollo y palo.
+                </p>
+
+                <div class="selector-variantes">
+
+                    <label class="radio-juguete">
+                        <input type="radio" name="variante-producto" value="hueso" checked>
+                        <img src="../imagenes/10-a Juguete mordedor (Hueso) Claro de Luna.png" alt="Variante hueso" class="miniatura">
+                        <h5>Hueso</h5>
+                    </label>
+
+                    <label class="radio-juguete">
+                        <input type="radio" name="variante-producto" value="luna" checked>
+                        <img src="../imagenes/10-b Juguete Mordedor (Luna) Claro de Luna.png" alt="Variante luna" class="miniatura">
+                        <h5>Luna</h5>
+                    </label>
+
+                    <label class="radio-juguete">
+                        <input type="radio" name="variante-producto" value="chuleta" checked>
+                        <img src="../imagenes/10-c Juguete mordedor (Pata de pollo) Claro de Luna.png" alt="Variante pata de pollo" class="miniatura">
+                        <h5>Pata de pollo</h5>
+                    </label>
+
+                    <label class="radio-juguete">
+                        <input type="radio" name="variante-producto" value="palo" checked>
+                        <img src="../imagenes/10-d Juguete Mordedor (Palo) Claro de Luna.png" alt="Variante palo" class="miniatura">
+                        <h5>Palo</h5>
+                    </label>
+
+                </div>
+
+                <p class="span1"> $10000</p>
+                <button type="button" class="boton">Comprar</button>
+            </div>
+
+
+
+            <div class="fotos_accesorio11">
+                <img src="../imagenes/11-a Cobertor Antidesgarro Claro de Luna (2 cuerpos).png" alt="Cobertor antidesgarro para sillón de dos cuerpos" class="acc_foto11a">
+                <img src="../imagenes/11-b Sofá con cobertor.png" alt="Sillón de dos cuerpos con cobertor" class="acc_foto11b">
+                <img src="../imagenes/11-c Cobertor Anti Desgarro para Sofá de Tres Cuerpos.png" alt="Cobertor antidesgarro para sillón de tres cuerpos" class="acc_foto11c">
+                <img src="../imagenes/11-d Sofá con cobertor (3 cuerpos).png" alt="Sillón de tres cuerpos con cobertor" class="acc_foto11d">
+                <img src="../imagenes/11-e Cobertor Antidesgarro para sofá 1 cuerpo.png" alt="Cobertor antidesgarro para sillón de un cuerpo" class="acc_foto11e">
+                <img src="../imagenes/11-f Sofá con Cobertor (1 cuerpo).png" alt="Sillón de un cuerpo con cobertor" class="acc_foto11f">
+
+            </div>
+
+            <div class="accesorio">
+                <h3>Cobertor Antidesgarro Claro de Luna</h3>
+                <p>Cobertor antidesgarro para sillones. Tejido de alta durabilidad en color arena. Alta resistencia al desgarro. Fácil colocación y lavado. Para sillones de uno, dos y tres cuerpos.
+                </p>
+
+                <div class="selector-variantes">
+
+                    <label class="radio-cobertor">
+                        <input type="radio" name="variante-producto" value="cobertor1c" checked>
+                        <img src="../imagenes/11-e Cobertor Antidesgarro para sofá 1 cuerpo.png" alt="Variante un cuerpo" class="miniatura">
+                        <h5>Un cuerpo</h5>
+                    </label>
+
+                    <label class="radio-cobertor">
+                        <input type="radio" name="variante-producto" value="cobertor2c" checked>
+                        <img src="../imagenes/11-a Cobertor Antidesgarro Claro de Luna (2 cuerpos).png" alt="Variante dos cuerpos" class="miniatura">
+                        <h5>Dos cuerpos</h5>
+                    </label>
+
+                    <label class="radio-cobertor">
+                        <input type="radio" name="variante-producto" value="cobertor3c" checked>
+                        <img src="../imagenes/11-c Cobertor Anti Desgarro para Sofá de Tres Cuerpos.png" alt="Variante tres cuerpos" class="miniatura">
+                        <h5>Tres cuerpos</h5>
+                    </label>
+
+                </div>
+
+                <p class="span1"> $25000</p>
+                <button type="button" class="boton">Comprar</button>
+            </div>
+            -->
+
+        </section>
+
+    </main>
+</body>
