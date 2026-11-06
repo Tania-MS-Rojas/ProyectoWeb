@@ -15,7 +15,7 @@ async function cargarProductos() {
 
             contenedor.innerHTML += `
             <div class="tarjeta">
-                <img src="${imagenPrincipal}" alt="${producto.alt}" id="imagen${producto.id}">
+                <img src="${imagenPrincipal}" alt="${producto.alt}" id="imagen${producto.id}" class="imagen_producto">
                 <h3>${producto.nombre}</h3>
                 <p>${producto.descripcion}</p>
 
@@ -33,7 +33,7 @@ async function cargarProductos() {
 
                 `: ""}
                 <p class="span1">$${producto.precio}</p>
-                <button onclick="agregarAlCarrito(${producto.id})" class="boton">Comprar</button>
+                <button onclick="agregarAlCarrito(${producto.id})" class="boton agregar-carrito">Comprar</button>
             </div>
             `;
             
