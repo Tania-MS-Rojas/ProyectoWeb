@@ -439,6 +439,8 @@ footer img {
     background-color: rgb(232, 161, 135);
 }
 
+
+
 /*------------------Botón Media Queries----------------------------*/
 
 @media (max-width: 1024px) {
@@ -463,7 +465,7 @@ footer img {
 }
 
 
-/*-----------------------Modo Oscuro--------------------------*/
+/*-----------------------Botón Modo Oscuro--------------------------*/
 
 .div_oscuro {
     display: flex;
@@ -480,7 +482,27 @@ footer img {
     background-color: rgb(23, 62, 119);
 }
 
+/*---------------------Boton Modo Oscuro Media Queries------------------*/
 
+@media (max-width: 768px) {
+    .boton_oscuro {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .boton_oscuro {
+        font-size: 0.65rem;
+    }
+
+    .div_oscuro {
+    padding-right: 1rem;
+    margin-top: 1rem;
+}
+}
+
+
+/*------------------------Modo Oscuro--------------------------------------------------*/
 
 body.modo_oscuro {
     background-color: rgb(3, 33, 63);

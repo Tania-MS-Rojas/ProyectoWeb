@@ -68,7 +68,7 @@ input {
 /*---------------------Media Queries----------------------------*/
 
 @media (max-width: 1200px) {
-    img  {
+    .imagen_producto  {
         width: 50%;
     }
 
@@ -82,7 +82,7 @@ input {
 }
 
 @media (max-width: 1024px) {
-    img  {
+    .imagen_producto  {
         width: 60%;
     }
 
@@ -96,7 +96,7 @@ input {
 }
 
 @media (max-width: 768px) {
-    img  {
+    .imagen_producto  {
         width: 65%;
     }
 
@@ -106,7 +106,7 @@ input {
 }
 
 @media (max-width: 600px) {
-    img  {
+    .imagen_producto  {
         width: 75%;
     }
 
@@ -116,7 +116,7 @@ input {
 }
 
 @media (max-width: 600px) {
-    img  {
+    .imagen_producto  {
         width: 90%;
     }
 }
