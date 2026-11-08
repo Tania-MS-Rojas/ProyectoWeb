@@ -66,6 +66,14 @@ select {
     top: -1.9rem;
 }
 
+.carrito2 {
+    display: none;
+}
+
+#contador2 {
+    display: none;
+}
+
 
 /*---------------Barra de Navegación Media Queries-------------*/
 
@@ -100,14 +108,32 @@ select {
         justify-content: space-between;
     }
 
-    .carrito {
-        margin-right: 0.5rem;
+    .carrito2 {
+        display: inline;
+        width: 2.1rem;
+        height: auto;
+        margin-top: 0.5rem;
+        border: none;
+        margin-bottom: 0;
+        margin-right: 0.2rem;
     }
 
-    .caja_contador {
-        margin-right: 1.5rem;
+    .caja_contador2 {
+        display: inline-flex;
+        position: relative;
+        align-items: center;
+        margin-right: 2rem;
     }
-}
+
+    #contador2 {
+        display: flex;
+        color: white;
+        font-size: 1rem;
+        font-weight: bold;
+        position: absolute;
+        top: -1.9rem;
+    }
+}    
 
 @media (max-width: 768px) {
     a {
@@ -434,4 +460,65 @@ footer img {
         padding: 0.3rem 0.9rem;
     }
     
+}
+
+
+/*-----------------------Modo Oscuro--------------------------*/
+
+.div_oscuro {
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 2rem;
+    margin-top: 2rem;
+}
+
+.boton_oscuro {
+    padding: 0.3rem;
+    font-size: 1rem;
+    font-family: 'Trade_Winds', sans-serif;
+    color: white;
+    background-color: rgb(23, 62, 119);
+}
+
+
+
+body.modo_oscuro {
+    background-color: rgb(3, 33, 63);
+
+    main p {
+        color: white;
+    }
+
+    h1, h2, h5, .servicios, .tabla, th, td, label {
+        color: white;
+    } 
+    
+    h3, .titulo_lista {
+        color: rgb(240, 70, 18);
+    }
+
+    .foto_doctores p, .guardia_div p, .equipo_div p, .descripcion_productos h2  {
+        color: rgb(240, 70, 18);
+    }
+
+    .span1, .span2 {
+        color: rgb(240, 70, 18);
+    }
+
+   /* img {
+        border: 7px groove rgb(214, 70, 18);
+    }*/
+
+    nav, footer {
+        background-color: rgb(214, 70, 18);
+    }
+
+    .estrellas h5 {
+        color: orange;
+    }
+
+    .boton_oscuro {
+        background-color: orangered;
+        color: white;
+    }
 }

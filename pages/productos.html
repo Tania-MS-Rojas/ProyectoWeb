@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="stylesheet" href="../styles.css">
 <link rel="stylesheet" href="../estilos/productos.css">
+<script src="../javascript.js" defer></script>
 <title>El Licántropo</title>
 </head>
 
@@ -36,11 +37,16 @@
             <option value="contacto.html">Contacto</option>
         </select>
 
-        <a href="./pages/carrito.html"><img src="../iconos/carrito blanco.png" class="carrito" alt="Carrito"><div class="caja_contador"><span id="contador">0</span></div></a>
+        <a href="./pages/carrito.html"><img src="../iconos/carrito blanco.png" class="carrito2" alt="Carrito"><div class="caja_contador2"><span id="contador2">0</span></div></a>
     </div>
 
     <main>
-        <!------------------------------------------------------MAIN--------------------------------------------------------------->
+        <!------------------------------------------------------MAIN------------------------------------------------------------->
+         
+        <div class="div_oscuro">
+            <button id="modo" class="boton_oscuro">Modo Oscuro 🌕</button>
+        </div>
+
         <!-------------------------------Descripción productos------------------------------------------------->
         <section class="descripcion_productos">
             <p>Nuestros dos fármacos, <span class="span1">Lobex®</span> y <span class="span1">Lobex Ultra®</span>, cuentan con una hormona sintética de tolerabilidad optimizada. <br>
@@ -64,7 +70,7 @@
                     se mimetiza con las hormonas naturales del cuerpo.
                     <br><span class="span2">Dosificación:</span> Formato de 28 comprimidos.</p>
                 <p class="span1"> $45000</p>
-                <button type="button" class="boton" data-id="1" data-nombre="Lobex" data-precio="45000">Comprar</button>
+                <button type="button" class="boton agregar-carrito" data-id="1">Comprar</button>
             </div>
         
 
@@ -84,7 +90,7 @@
                     <br><span class="span2">Dosificación Inteligente:</span> Posee 21 comprimidos blancos, y 7 comprimidos de color con efecto concentrado, para ser ingeridos durante la semana de luna llena.
                     <br>Formato de 28 comprimidos.</p>
                 <p class="span1"> $55000</p>
-                <button type="button" class="boton" data-id="2" data-nombre="Lobex Ultra" data-precio="55000">Comprar</button>
+                <button type="button" class="boton agregar-carrito" data-id="2">Comprar</button>
             </div>
         
         </section>
@@ -112,7 +118,7 @@
                     control de los impulsos. Incorpora paracetamol para el alivio simultáneo de cefaleas asociadas.
                     <br><span class="span2">Dosificación:</span> Formato de 10 comprimidos. </p>
                     <p class="span1"> $9000</p>
-                <button type="button" class="boton" data-id="3" data-nombre="Lobato" data-precio="9000">Comprar</button>
+                <button type="button" class="boton agregar-carrito" data-id="3">Comprar</button>
             </div>
         
         </section>
