@@ -505,9 +505,6 @@ body.modo_oscuro {
         color: rgb(240, 70, 18);
     }
 
-   /* img {
-        border: 7px groove rgb(214, 70, 18);
-    }*/
 
     nav, footer {
         background-color: rgb(214, 70, 18);
@@ -521,4 +518,5 @@ body.modo_oscuro {
         background-color: orangered;
         color: white;
     }
+
 }
