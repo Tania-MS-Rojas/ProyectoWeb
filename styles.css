@@ -14,6 +14,10 @@
     box-sizing: border-box;
 }
 
+body {
+    min-height: 100vh;
+}
+
 /*-----------------------------------Barra de Navegación--------------------------------------*/
 nav {
     font-family: 'Trade_Winds', sans-serif;
@@ -295,6 +299,8 @@ footer {
     text-align: center;
     padding-top: 1rem;
     padding-bottom: 1rem;
+    position: sticky;
+    top: 100%;
 }
 
 
