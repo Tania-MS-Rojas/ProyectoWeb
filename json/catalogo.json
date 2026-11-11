@@ -20,6 +20,7 @@
     "precio": 5000, 
     "imagen": "../imagenes/1- Champú Claro de Luna Neutro.png",
     "alt": "Champú Neutro Claro de Luna",
+    "categoria": "higiene",
     "descripcion": "Presentamos nuestro nuevo shampoo 2 en 1, limpia y acondiciona tu pelaje. No deja la sensación de grasitud o   sequedad de los productos humanos, está especialmente diseñado para pelaje lobuno.\nSi las fragancias de productos humanos te resultan muy fuertes o poco agradables durante tu conversión, presentamos la versión sin aroma."
     },
 
@@ -28,6 +29,7 @@
     "precio": 5000, 
     "imagen": "../imagenes/2- Champú Claro de Luna, Aires del Bosque.png",
     "alt": "Champú Claro de Luna, aroma Aires del Bosque",
+    "categoria": "higiene",
     "descripcion": "Presentamos nuestro nuevo shampoo 2 en 1, limpia y acondiciona tu pelaje. No deja la sensación de grasitud o sequedad de los productos humanos, está especialmente diseñado para pelaje lobuno.\nSi las fragancias de productos humanos te resultan muy fuertes o poco agradables durante tu conversión, presentamos la versión <em>Aires del Bosque</em>, con un aroma delicado y persistente."
     },
 
@@ -36,6 +38,7 @@
     "precio": 6000, 
     "imagen": "../imagenes/3- Cepillo Claro de Luna para Lobos.png",
     "alt": "Cepillo Claro de Luna",
+    "categoria": "higiene",
     "descripcion": "El pelaje lobuno no es como cualquiera. Si se usa un cepillo inadecuado se encrespa o electrifica con facilidad. Es por eso que presentamos nuestro cepillo fabricado con cerdas suaves, que desenredan y eliminan los pelos muertos. \nIdeal para un pelaje fuerte y saludable."
     },
 
@@ -44,6 +47,7 @@
     "precio": 6000, 
     "imagen": "../imagenes/4- Rodillo Antipelos Claro de Luna.png",
     "alt": "Rodillo quitapelos con repuesto",
+    "categoria": "higiene",
     "descripcion": "¿Cada vez que te convertís dejás pelos por toda la casa? Presentamos nuestro rodillo quitapelos. Elimina el pelo y la pelusa de tu ropa, muebles y superficies. Con repuesto de 60 hojas"
     },
 
@@ -52,6 +56,7 @@
     "precio": 8000, 
     "imagen": "../imagenes/5- Pipeta antipulgas Claro de Luna para hombres lobo.png",
     "alt": "Pipeta Antipulgas de fácil aplicación",
+    "categoria": "higiene",
     "descripcion": "Elimina pulgas y previene su reaparición. Fácil aplicación. Acción rápida."
     },
 
@@ -60,6 +65,7 @@
     "precio": 4000, 
     "imagen": "../imagenes/6- Cepillo de Dientes Claro de Luna.png",
     "alt": "Cepillo de Dientes Claro de Luna",
+    "categoria": "higiene",
     "descripcion": "La dentadura lobuna requiere de un cuidado especial, es por eso que presentamos nuestro cepillo de dientes especialmente adaptado para vos. Con cerdas suaves, protegen el esmalte y proporcionan una limpieza profunda. \nCuida tu sonrisa tan fuerte como tu instinto."
     },
 
@@ -68,6 +74,7 @@
     "precio": 8000, 
     "imagen": "../imagenes/7- Cortauñas Claro de Luna.png",
     "alt": "Cortauñas para garras y uñas",
+    "categoria": "higiene",
     "descripcion": "Los productos humanos no son suficiente a la hora de cortar las garras, es por eso que presentamos el cortauñas <em>Claro de Luna</em>, diseñado con acero inoxidable de alta resistencia. Proporciona un corte preciso y seguro."
     },
 
@@ -76,6 +83,7 @@
     "precio": 10000, 
     "imagen": "../imagenes/8- Comedero Lobo Claro de Luna.png",
     "alt": "Cuenco comedero Claro de Luna",
+    "categoria": "comederos",
     "descripcion": "Cuenco comedero para los días de conversión. Confeccionado con un material altamente resistente y duradero."
     },
 
@@ -84,6 +92,7 @@
     "precio": 10000, 
     "imagen": "../imagenes/9- Bebedero Claro de Luna con Lobo.png",
     "alt": "Cuenco bebedero Claro de Luna",
+    "categoria": "comederos",
     "descripcion": "Cuenco bebedero para los días de conversión. Confeccionado con un material altamente resistente y duradero. \nTu agua más fresca todos los días."
     },
 
@@ -103,6 +112,7 @@
         "Juguete mordedor forma de pata de pollo",
         "Juguete mordedor forma de palo/rama"
         ], 
+    "categoria": "juguetes",    
     "descripcion": "Juguete mordedor con varias formas, realizado con caucho de alta resistencia. Ayuda a reducir la ansiedad. \nEn formas de hueso, luna, pata de pollo y palo."   
     },
 
@@ -126,6 +136,7 @@
         "Cobertor antidesgarro para sillón de un cuerpo",
         "Sillón de un cuerpo con cobertor"
         ],
+    "categoria": "hogar",
     "descripcion": "Cobertor antidesgarro para sillones. Tejido de alta durabilidad en color arena. Alta resistencia al desgarro. Fácil colocación y lavado. Para sillones de uno, dos y tres cuerpos."
     }
 
