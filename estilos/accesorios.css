@@ -195,6 +195,10 @@ input {
     .buscador_y_filtro {
         width: 26%;
     }
+
+    .mensaje-buscados {
+        font-size: 2rem;
+    }
 }
 
 @media (max-width: 768px) {
@@ -208,6 +212,10 @@ input {
 
     #buscador {
         font-size: 1rem;
+    }
+
+    .mensaje-buscados {
+        font-size: 1.7rem;
     }
 }
 
@@ -232,6 +240,10 @@ input {
     .buscador_y_filtro {
         width: 44%;
     }
+
+    .mensaje-buscados {
+        font-size: 1.5rem;
+    }
 }
 
 @media (max-width: 420px) {
@@ -242,6 +254,10 @@ input {
 
     #filtro-categoria {
         margin-top: 0.7rem;
+    }
+
+    .mensaje-buscados {
+        font-size: 1.3rem;
     }
 }
 
@@ -257,4 +273,6 @@ input {
     #buscador {
         font-size: 0.9rem;
     }
+
+    
 }
