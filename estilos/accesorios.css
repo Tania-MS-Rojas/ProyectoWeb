@@ -1,29 +1,39 @@
 /*--------------------Randerizado Tarjetas--------------------*/
 
 #contenedor-productos {
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-rows: auto;
-    gap: 7rem;
-    align-items: center;
-    justify-items: center;
-    margin-top: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     margin-bottom: 8rem;
+    gap: 2rem;
 }
 
 .tarjeta {
     display: flex;
     flex-direction: column;
-    width: 70%;
-    text-align: justify;
-    justify-content: center;
+    width: 30%;
+    height: auto;
+    justify-content: space-between;
     align-items: center;
+    margin-bottom: 8rem;
+    padding-top: 1rem;
+    padding-bottom: 2rem;
+    border: 1px solid gainsboro;
+    border-radius: 10px;
+}
+
+.tarjeta:hover {
+    transform: scale(1.03);
 }
 
 .imagen_producto {
-    width: 40%;
+    width: 45%;
+    height: 42%;
     border: 1px solid gainsboro;
     margin-bottom: 3rem;
+    object-fit: contain;
+    background-color: white;
+    flex-shrink: 0;
 }
 
 .span1 {
@@ -35,35 +45,7 @@
 h3 {
     margin-bottom: 2.5rem;
     text-align: center;
-}
-
-.selector-variantes {
-    display: flex;
-    justify-content: center;
-    margin-top: 1.5rem;
-}
-
-.radio-juguete {
-    display: flex;
-    flex-direction: column-reverse;
-    width: 15%;
-}
-
-.miniatura {
-    width: 40%;
-    align-self: center;
-}
-
-h5 {
-    color: rgb(82, 88, 88);
-    font-size: 1rem;
-    text-align: center;
-    margin-bottom: 0.4rem;
-}
-
-input {
-    margin-top: 0.7rem;
-
+    font-size: 1.35rem;
 }
 
 
@@ -73,14 +55,6 @@ input {
     .imagen_producto  {
         width: 50%;
     }
-
-    .miniatura {
-        width: 50%;
-    }
-
-    .radio-juguete {
-        width: 18%;
-    }
 }
 
 @media (max-width: 1024px) {
@@ -88,13 +62,6 @@ input {
         width: 60%;
     }
 
-    .miniatura {
-        width: 60%;
-    }
-
-    .radio-juguete {
-        width: 20%;
-    }
 }
 
 @media (max-width: 768px) {
@@ -102,9 +69,6 @@ input {
         width: 65%;
     }
 
-    .radio-juguete {
-        width: 30%;
-    }
 }
 
 @media (max-width: 600px) {
@@ -112,9 +76,6 @@ input {
         width: 75%;
     }
 
-    .radio-juguete {
-        width: 50%;
-    }
 }
 
 @media (max-width: 600px) {
@@ -123,6 +84,61 @@ input {
     }
 }
 
+/*----------------------Modal----------------------------------------*/
+
+.modal {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    position: fixed;
+    z-index: 9999;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 50%;
+    background-color: white;
+    border: 2px solid gainsboro;
+    padding: 1.5rem 1.5rem;
+    border-radius: 10px;
+}
+
+.modal img {
+    width: 42%;
+    margin: 2rem 0;
+}
+
+.modal h3 {
+    font-size: 1.8rem;
+}
+
+#modalDescripcion {
+    font-size: 1.3rem;
+    text-align: center;
+}
+
+.modal.visible {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.ver-descripcion {
+    color: rgb(106, 131, 169);
+    font-size: 1.5rem;
+    text-decoration: underline;
+    font-style: italic;
+    cursor: pointer;
+}
+
+.cerrar-modal {
+    align-self: flex-end;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: orangered;
+    padding: 0 4px;
+}
 
 
 /*-----------Media Queries Filtro y Buscador--------------------*/
@@ -131,6 +147,7 @@ input {
     display: revert; /*Tengo select display:none en el navbar2*/
     margin-top: 1.5rem;
     margin-left: 1rem;
+    margin-bottom: 4rem;
     font-family: 'Trade_Winds', sans-serif;
     font-size: 1.2rem;
     color: orangered;

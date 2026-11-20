@@ -1,3 +1,5 @@
+/*-----------------------Header-------------------------------*/
+
 .carrito_icono {
     width: 13rem;
     text-align: center;
@@ -14,3 +16,64 @@ h1 {
     padding-right: 4rem;
 }
 
+
+/*--------------------Carrito------------------------------*/
+
+#carrito {
+    display: flex;
+    flex-direction: column;
+    margin-top: 4rem;
+    gap: 2rem;
+}
+
+
+.tarjeta_carrito {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr 1.1fr;
+    align-items: center;
+    text-align: center;
+    border: 2px solid aqua;
+}
+
+.imagen_carrito {
+    width: 40%;
+    margin-inline: auto;
+}
+
+.span1 {
+    color: orangered;
+    font-weight: 1000;
+    
+}
+
+.nombre_producto {
+    font-size: 1.5rem;
+    font-style: normal;
+}
+
+.precio_cantidad {
+    display: flex;
+    justify-content: space-around;
+}
+
+.boton {
+    display: flex;
+    margin-inline: auto 0;
+    margin-right: 1rem;
+}
+
+.input_cantidad {
+    width: 8%;
+}
+
+.tacho {
+    padding: 0 1rem;
+}
+
+.no_productos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.2rem;
+    margin-top: 4rem;
+}

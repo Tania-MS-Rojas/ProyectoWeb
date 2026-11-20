@@ -1,4 +1,101 @@
-const catalogo = [
+const contador = document.getElementById("contador");
+const vaciar = document.getElementById("vaciar_carrito");
+const carritoContenedor = document.getElementById("carrito")
+
+
+function obtenerCarrito() {
+    return JSON.parse(localStorage.getItem("carrito")) || [];
+}
+
+
+function guardarCarrito(carrito){
+    localStorage.setItem("carrito", JSON.stringify(carrito));
+}
+
+
+function actualizarContador() {
+    if(!contador) return;
+    contador.textContent = obtenerCarrito().length;
+}
+
+
+function agregarAlCarrito(idProducto) {
+
+    const productoEncontrado = catalogo.find(producto => producto.id === idProducto);
+
+    if(!productoEncontrado) return;
+
+    const carrito = obtenerCarrito();
+    carrito.push(productoEncontrado);
+    guardarCarrito(carrito);
+    actualizarContador();
+
+     const indiceExistente = carrito.findIndex(item => item.id === producto.id);
+        if(indiceExistente !== -1) {
+            carrito[indiceExistente].cantidad ++;}
+        
+}
+
+
+if(vaciar) {
+    vaciar.addEventListener("click", () => {
+        localStorage.removeItem("carrito");
+        actualizarContador();
+        renderizarCarrito();
+    });
+}
+
+
+function renderizarCarrito() {
+
+    if (!carritoContenedor) return;
+
+    const productos = obtenerCarrito();
+
+    if(productos.length == 0) {
+        carritoContenedor.innerHTML = `
+            <div>
+            <p class="no_productos">Tu carrito está vacío.</p>
+            </div>`
+            vaciar_carrito.style.display = "none";
+            return;
+    } else {
+        carritoContenedor.innerHTML = "";
+
+        productos.forEach((producto) => {
+
+            carritoContenedor.innerHTML += `
+            <div class="tarjeta_carrito">
+                <img src="${producto.imagen}" alt="${producto.alt}" id="imagen${producto.id}" class="imagen_carrito">
+                <h3 class="nombre_producto">${producto.nombre}</h3>
+                <div class="precio_cantidad">
+                <input type="number" value="${producto.cantidad} min="1" max="50" class="input_cantidad">
+                <p class="span1">$${producto.precio}</p>
+                <button class="tacho">🗑️</button>
+                </div>
+            </div>
+            `;
+        });
+    };
+}
+ 
+
+
+actualizarContador();
+renderizarCarrito();
+
+
+
+
+
+
+
+
+
+
+
+
+/*const catalogo = [
     {id: "1", nombre: "Lobex", precio: 45000},
     {id: "2", nombre: "Lobex Ultra", precio: 55000},
     {id: "3", nombre: "Lobato", precio: 9000},
@@ -15,52 +112,7 @@ const catalogo = [
     {id: "14", nombre: "Cobertor Antidesgarro", precio: 25000, variantes:["1 cuerpo", "2 cuerpos", "3 cuerpos"]},
 
 ]
-
-document.addEventListener("DOMContentLoaded", function(){
-    cargarCarrito();
-});
-
-
-/*----------Agregar al Carrito-----------*/
-
-let comprar = document.getElementsByClassName("boton");
-    for(let i = 0; i < comprar.length; i++) {
-        comprar[i].addEventListener("click", agregarProducto);
-    }
-
-    document.getElementById("vaciar-carrito").addEventListener("click",
-        function () {
-            localStorage.removeItem("carrito");
-            cargarCarrito();
-        }
-    );
-
-function agregarProducto(compra) {
-    let producto = {
-        id: compra.target.getAttribute("data-id"),
-        nombre: compra.target.getAttribute("data-nombre"),
-        precio: compra.target.getAttribute("data-precio")
-    };
-
-    let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
-        carrito.push(producto);
-        localStorage.setItem("carrito", JSON.stringify(carrito));
-        cargarCarrito();
-};
-
-function cargarCarrito() {
-    let listaCarrito = document.getElementById("lista-carrito");
-    listaCarrito.innerHTML = "";
-
-    let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
-        for(let i = 0; i < carrito.length; i++);
-        let producto = carrito[i];
-
-        let li = document.createElement("li");
-        li.textContent = producto.nombre + " - $" + producto.precio;
-        listaCarrito.appendChild(li);
-
-};
+*/
 
 
 
