@@ -16,7 +16,7 @@
     "imagen": "../imagenes/Lobato.png"},
 
     {"id": "4", 
-    "nombre": "Shampoo y Acondicionador 2 en 1 - Neutro", 
+    "nombre": "Shampoo 2 en 1 - Neutro", 
     "precio": 5000, 
     "imagen": "../imagenes/1- Champú Claro de Luna Neutro.png",
     "alt": "Champú Neutro Claro de Luna",
@@ -25,7 +25,7 @@
     },
 
     {"id": "5", 
-    "nombre": "Shampoo Aires del Bosque", 
+    "nombre": "Shampoo 2 en 1 - Aires del Bosque", 
     "precio": 5000, 
     "imagen": "../imagenes/2- Champú Claro de Luna, Aires del Bosque.png",
     "alt": "Champú Claro de Luna, aroma Aires del Bosque",
@@ -99,45 +99,65 @@
     {"id": "13", 
     "nombre": "Juguete Mordedor", 
     "precio": 10000, 
-    "variantes":["Hueso", "Luna", "Pata de pollo", "Palo"], 
-    "imagen": 
-        ["../imagenes/10-a Juguete mordedor (Hueso) Claro de Luna.png",
-        "../imagenes/10-b Juguete Mordedor (Luna) Claro de Luna.png",
-        "../imagenes/10-c Juguete mordedor (Pata de pollo) Claro de Luna.png",
-        "../imagenes/10-d Juguete Mordedor (Palo) Claro de Luna.png"
-        ],
-    "alt": 
-        ["Juguete mordedor forma de hueso",
-        "Juguete mordedor forma de luna",
-        "Juguete mordedor forma de pata de pollo",
-        "Juguete mordedor forma de palo/rama"
-        ], 
+    "imagen": "../imagenes/10-a Juguete mordedor (Hueso) Claro de Luna.png",
+    "alt": "Juguete mordedor forma de hueso",
     "categoria": "juguetes",    
-    "descripcion": "Juguete mordedor con varias formas, realizado con caucho de alta resistencia. Ayuda a reducir la ansiedad. \nEn formas de hueso, luna, pata de pollo y palo."   
+    "descripcion": "Juguete mordedor con forma de hueso, realizado con caucho de alta resistencia. Ayuda a reducir la ansiedad."   
     },
 
     {"id": "14", 
+    "nombre": "Juguete Mordedor", 
+    "precio": 10000, 
+    "imagen": "../imagenes/10-b Juguete Mordedor (Luna) Claro de Luna.png",
+    "alt": "Juguete mordedor forma de luna", 
+    "categoria": "juguetes",    
+    "descripcion": "Juguete mordedor con forma de luna, realizado con caucho de alta resistencia. Ayuda a reducir la ansiedad."   
+    },
+
+    {"id": "15", 
+    "nombre": "Juguete Mordedor", 
+    "precio": 10000, 
+    "imagen": "../imagenes/10-c Juguete mordedor (Pata de pollo) Claro de Luna.png",
+    "alt": "Juguete mordedor forma de pata de pollo", 
+    "categoria": "juguetes",    
+    "descripcion": "Juguete mordedor con forma de pata de pollo, realizado con caucho de alta resistencia. Ayuda a reducir la ansiedad."   
+    },
+
+    {"id": "16", 
+    "nombre": "Juguete Mordedor", 
+    "precio": 10000, 
+    "imagen": "../imagenes/10-d Juguete Mordedor (Palo) Claro de Luna.png",
+    "alt": "Juguete mordedor forma de palo/rama",
+    "categoria": "juguetes",    
+    "descripcion": "Juguete mordedor con forma de palo o rama, realizado con caucho de alta resistencia. Ayuda a reducir la ansiedad."   
+    },
+   
+    {"id": "17", 
     "nombre": "Cobertor Antidesgarro", 
     "precio": 25000, 
-    "variantes":["1 cuerpo", "2 cuerpos", "3 cuerpos"],
-    "imagen": 
-        ["../imagenes/11-e Cobertor Antidesgarro para sofá 1 cuerpo.png",
-        "../imagenes/11-a Cobertor Antidesgarro Claro de Luna (2 cuerpos).png",
-        "../imagenes/11-c Cobertor Anti Desgarro para Sofá de Tres Cuerpos.png",
-        "../imagenes/11-b Sofá con cobertor.png",
-        "../imagenes/11-f Sofá con Cobertor (1 cuerpo).png",
-        "../imagenes/11-d Sofá con cobertor (3 cuerpos).png"
-        ],
-    "alt": 
-        ["Cobertor antidesgarro para sillón de dos cuerpos",
-        "Sillón de dos cuerpos con cobertor",
-        "Cobertor antidesgarro para sillón de tres cuerpos",
-        "Sillón de tres cuerpos con cobertor",
-        "Cobertor antidesgarro para sillón de un cuerpo",
-        "Sillón de un cuerpo con cobertor"
-        ],
+    "imagen": "../imagenes/11-a Cobertor Antidesgarro para sofá 1 cuerpo.png",
+    "alt": "Cobertor antidesgarro para sillón de un cuerpo",
     "categoria": "hogar",
-    "descripcion": "Cobertor antidesgarro para sillones. Tejido de alta durabilidad en color arena. Alta resistencia al desgarro. Fácil colocación y lavado. Para sillones de uno, dos y tres cuerpos."
+    "descripcion": "Cobertor antidesgarro para sillones. Tejido de alta durabilidad en color arena. Alta resistencia al desgarro. Fácil colocación y lavado. Para sillones de un cuerpo."
+    },
+
+
+    {"id": "18", 
+    "nombre": "Cobertor Antidesgarro", 
+    "precio": 25000, 
+    "imagen": "../imagenes/11-c Cobertor Antidesgarro Claro de Luna (2 cuerpos).png",
+    "alt": "Cobertor antidesgarro para sillón de dos cuerpos",
+    "categoria": "hogar",
+    "descripcion": "Cobertor antidesgarro para sillones. Tejido de alta durabilidad en color arena. Alta resistencia al desgarro. Fácil colocación y lavado. Para sillones de dos cuerpos."
+    },
+
+    {"id": "19", 
+    "nombre": "Cobertor Antidesgarro", 
+    "precio": 25000, 
+    "imagen": "../imagenes/11-e Cobertor Anti Desgarro para Sofá de Tres Cuerpos.png",
+    "alt": "Cobertor antidesgarro para sillón de tres cuerpos",
+    "categoria": "hogar",
+    "descripcion": "Cobertor antidesgarro para sillones. Tejido de alta durabilidad en color arena. Alta resistencia al desgarro. Fácil colocación y lavado. Para sillones de tres cuerpos."
     }
 
 ]

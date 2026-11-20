@@ -9,46 +9,11 @@ async function cargarProductos() {
 
         catalogo = await respuesta.json();
 
-        randerizar(catalogo.slice(3,14));
+        renderizar(catalogo.slice(3,19));
 
         const guardada = sessionStorage.getItem("categoria") || "todas";
-        randerizar(filtrarCategoria(guardada));
+        renderizar(filtrarCategoria(guardada));
 
-
-
-       /* const contenedor = document.getElementById("contenedor-productos");
-
-        catalogo.slice(3,14).forEach((producto) => {
-
-            const imagenPrincipal = Array.isArray(producto.imagen)
-                ? producto.imagen[0]
-                : producto.imagen;
-
-            contenedor.innerHTML += `
-            <div class="tarjeta">
-                <img src="${imagenPrincipal}" alt="${producto.alt}" id="imagen${producto.id}" class="imagen_producto">
-                <h3>${producto.nombre}</h3>
-                <p>${producto.descripcion}</p>
-
-                ${producto.variantes ? `
-                 <div class="selector-variantes">
-                    ${producto.variantes.map((variante, indice) => `
-                    <label class="radio-juguete">
-                        <input type="radio" name="variante-${producto.id}" value="${variante}" ${indice === 0 ? "checked" : ""}
-                        onchange="cambiarFoto(${producto.id}, '${producto.imagen[indice]}')">
-                        <img src="${producto.imagen[indice] || imagenPrincipal}" alt="${variante}" class="miniatura">
-                        <h5>${variante}</h5>
-                    </label>
-                `).join("")}
-                </div>
-
-                `: ""}
-                <p class="span1">$${producto.precio}</p>
-                <button onclick="agregarAlCarrito(${producto.id})" class="boton agregar-carrito">Comprar</button>
-            </div>
-            `;
-            
-        });*/
 
     } catch (error){
         console.error("Error al obtener listado de productos", error);
@@ -58,45 +23,41 @@ async function cargarProductos() {
 
 
 
-/*----------------------Randerizado dinámico----------------------*/
+/*----------------------Renderizado dinámico----------------------*/
 
-function randerizar(catalogoVisible) {
+function renderizar(catalogoVisible) {
     const contenedor = document.getElementById("contenedor-productos");
 
+        if(!contenedor) return;
+        
         contenedor.innerHTML = "";
 
         catalogoVisible.forEach((producto) => {
 
-            const imagenPrincipal = Array.isArray(producto.imagen)
-                ? producto.imagen[0]
-                : producto.imagen;
-
             contenedor.innerHTML += `
             <div class="tarjeta">
-                <img src="${imagenPrincipal}" alt="${producto.alt}" id="imagen${producto.id}" class="imagen_producto">
+                <img src="${producto.imagen}" alt="${producto.alt}" id="imagen${producto.id}" class="imagen_producto">
                 <h3>${producto.nombre}</h3>
-                <p>${producto.descripcion}</p>
-
-                ${producto.variantes ? `
-                 <div class="selector-variantes">
-                    ${producto.variantes.map((variante, indice) => `
-                    <label class="radio-juguete">
-                        <input type="radio" name="variante-${producto.id}" value="${variante}" ${indice === 0 ? "checked" : ""}
-                        onchange="cambiarFoto(${producto.id}, '${producto.imagen[indice]}')">
-                        <img src="${producto.imagen[indice] || imagenPrincipal}" alt="${variante}" class="miniatura">
-                        <h5>${variante}</h5>
-                    </label>
-                `).join("")}
-                </div>
-
-                `: ""}
+                <a id="verDescripcion-${producto.id}" class="ver-descripcion">Ver descripción</a>
                 <p class="span1">$${producto.precio}</p>
-                <button onclick="agregarAlCarrito(${producto.id})" class="boton agregar-carrito">Comprar</button>
+                <button onclick="agregarAlCarrito('${producto.id}')" class="boton agregar-carrito">Comprar</button>
             </div>
             `;
             
         });
+
+        catalogoVisible.forEach((producto) => {
+            const verDescripcion = document.getElementById(`verDescripcion-${producto.id}`);
+
+            if(verDescripcion) {
+                verDescripcion.addEventListener ("click", () => {
+                    abrirModal(producto);
+                });
+            }
+        });  
+        
 }
+
 
 
 /*----------------Filtros----------------*/
@@ -105,35 +66,35 @@ const filtro = document.getElementById("filtro-categoria");
 
 function filtrarCategoria(categoria) {
     if (categoria === "todas"){
-        return catalogo.slice(3,14);
+        return catalogo.slice(3,19);
     }
     return catalogo.filter(producto => producto.categoria === categoria);
 }
 
+if (filtro) {
+    const guardada = sessionStorage.getItem("categoria") || "todas";
+    filtro.value = guardada;
 
-const guardada = sessionStorage.getItem("categoria") || "todas";
-filtro.value = guardada;
 
-
-filtro.addEventListener("change", () => {
-    sessionStorage.setItem("categoria", filtro.value);
-    randerizar(filtrarCategoria(filtro.value));
-});
-
+    filtro.addEventListener("change", () => {
+        sessionStorage.setItem("categoria", filtro.value);
+        renderizar(filtrarCategoria(filtro.value));
+    });
+}
 
 /*---------------------Buscador---------------------*/
 
 const buscador = document.getElementById("buscador");
 
 
-buscador.addEventListener("input", () => {
+buscador?.addEventListener("input", () => {
     const texto = buscador.value.toLowerCase();
 
-    const buscados = catalogo.slice(3,14).filter(producto => {
+    const buscados = catalogo.slice(3,19).filter(producto => {
         return producto.nombre.toLowerCase().includes(texto);
     });
 
-    randerizar(buscados);
+    renderizar(buscados);
 
     if (buscados.length == 0) {
         const contenedor = document.getElementById("contenedor-productos");
@@ -143,6 +104,25 @@ buscador.addEventListener("input", () => {
             </div>
     `}
 });
+
+
+/*-------------------Modal--------------------------*/
+
+function abrirModal(producto) {
+    document.getElementById('modalImagen').src = producto.imagen;
+    document.getElementById('modalImagen').alt = producto.alt;
+    document.getElementById('modalNombre').textContent = producto.nombre;
+    document.getElementById('modalDescripcion').innerHTML = producto.descripcion; //Inner y no text para que me tome el <em>//
+    document.getElementById('modalPrecio').textContent = `$${producto.precio}`;
+    document.getElementById('modal').classList.add('visible');
+}
+
+function cerrarModal() {
+    document.getElementById('modal').classList.remove('visible');
+}
+
+document.getElementById('cerrarModal').addEventListener("click", cerrarModal);
+
 
 
 cargarProductos();

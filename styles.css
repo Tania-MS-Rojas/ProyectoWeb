@@ -547,4 +547,8 @@ body.modo_oscuro {
         color: white;
     }
 
+    .modal {
+        background-color: rgb(3, 33, 63);;
+    }
+
 }
