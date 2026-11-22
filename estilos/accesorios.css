@@ -4,6 +4,7 @@
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
+    padding: 0 2rem;
     margin-bottom: 8rem;
     gap: 2rem;
 }
@@ -11,15 +12,16 @@
 .tarjeta {
     display: flex;
     flex-direction: column;
-    width: 30%;
+    width: 28%;
     height: auto;
+    min-width: 24rem;
     justify-content: space-between;
     align-items: center;
     margin-bottom: 8rem;
-    padding-top: 1rem;
-    padding-bottom: 2rem;
+    padding: 1rem 1rem 2rem 1rem;
     border: 1px solid gainsboro;
     border-radius: 10px;
+    box-sizing: border-box;
 }
 
 .tarjeta:hover {
@@ -28,7 +30,7 @@
 
 .imagen_producto {
     width: 45%;
-    height: 42%;
+    aspect-ratio: 1/1;
     border: 1px solid gainsboro;
     margin-bottom: 3rem;
     object-fit: contain;
@@ -49,39 +51,85 @@ h3 {
 }
 
 
+
 /*---------------------Media Queries----------------------------*/
 
-@media (max-width: 1200px) {
+@media (max-width: 1279px) {
+    #contenedor-productos {
+        gap: 5rem;
+    }
+
+    .tarjeta {
+        margin-bottom: 3rem;
+    }
+
     .imagen_producto  {
         width: 50%;
+        margin-bottom: 2rem;
+    }
+
+    h3 {
+        font-size: 1.3rem;
+        margin-bottom: 2rem;
+    }
+
+    .span1 {
+        font-size: 1.2rem;
+    }
+
+    .ver-descripcion {
+        font-size: 1.2rem !important;
+    }
+
+    .boton {
+        font-size: 1rem;
     }
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 992px) {
+    #contenedor-productos {
+        gap: 3rem;
+    }
+
     .imagen_producto  {
         width: 60%;
     }
 
+    h3 {
+        font-size: 1.1rem;
+        margin-bottom: 1.8rem;
+    }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 420px) {
     .imagen_producto  {
         width: 65%;
     }
 
-}
-
-@media (max-width: 600px) {
-    .imagen_producto  {
-        width: 75%;
+    .tarjeta {
+        width: 20%;
+        min-width: 16rem;
+        padding: 1rem;
+        margin-inline: 6rem;
     }
 
-}
-
-@media (max-width: 600px) {
-    .imagen_producto  {
-        width: 90%;
+    h3 {
+        font-size: 0.9rem;
     }
+
+    .span1 {
+        font-size: 1rem;
+    }
+
+    .ver-descripcion {
+        font-size: 1rem !important;
+    }
+
+    .boton {
+        font-size: 0.8rem;
+    }
+
+
 }
 
 /*----------------------Modal----------------------------------------*/
@@ -140,6 +188,97 @@ h3 {
     padding: 0 4px;
 }
 
+/*--------------------Modal Media queries---------------*/
+
+@media (max-width: 1279px) {
+    .modal {
+        width: 60%;
+    }
+
+    .modal h3 {
+        font-size: 1.6rem;
+    }
+
+    #modalDescripcion {
+        font-size: 1.15rem;
+    }
+
+    .cerrar-modal {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 1024px) {
+    .modal {
+        width: 66%;
+    }
+
+    .modal h3 {
+        font-size: 1.4rem;
+    }
+
+    #modalDescripcion {
+        font-size: 1.1rem;
+    }
+
+    .modal img {
+        width: 46%;
+        margin: 2rem 0;
+    }
+
+    .cerrar-modal {
+        font-size: 1.3rem;
+    }
+
+    .modal .span1 {
+        font-size: 1.14rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .modal {
+        width: 75%;
+    }
+
+    .cerrar-modal {
+        font-size: 1.2rem;
+    }
+
+    .modal .span1 {
+        font-size: 1.13rem;
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .modal {
+        width: 80%;
+        padding: 1.1rem 1.5rem;
+    }
+
+    .cerrar-modal {
+        font-size: 1.1rem;
+    }
+
+    .modal h3 {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 420px) {
+    .modal {
+        width: 90%;
+    }
+
+    .cerrar-modal {
+        font-size: 1rem;
+    }
+
+    .modal h3 {
+        font-size: 1.1rem;
+    }
+}
+
 
 /*-----------Media Queries Filtro y Buscador--------------------*/
 
@@ -173,7 +312,9 @@ h3 {
     font-style: italic;
 }
 
-/*-------------------Filtro y Buscador--------------------*/
+
+
+/*----------------------------Filtro y Buscador---------------------------*/
 
 @media (max-width: 1750px) {
     #filtro-categoria {
@@ -196,8 +337,7 @@ h3 {
 @media (max-width: 992px) {
     #filtro-categoria {
         all: revert;
-        margin-top: 1rem;
-        margin-left: 1rem;
+        margin: 1rem 0 2.5rem 1rem;
         font-family: 'Trade_Winds', sans-serif;
         color: orangered;
         padding-left: 0.2rem;
@@ -211,6 +351,7 @@ h3 {
 
     .buscador_y_filtro {
         width: 26%;
+        margin-bottom: 2rem;
     }
 
     .mensaje-buscados {
@@ -240,7 +381,7 @@ h3 {
     .buscador_y_filtro {
         width: 40%;
         margin-inline: auto;
-        margin-bottom: 5rem;
+        margin-bottom: 3rem;
     }
 
     #buscador {

@@ -1,19 +1,35 @@
 /*-----------------------Header-------------------------------*/
-
-.carrito_icono {
-    width: 13rem;
-    text-align: center;
-    margin-top: 2rem;
+.header_secciones {
+    height: 12rem;
+    display: flex;
+    align-content: center;
+    background-position: center 45%;
 }
 
-h1 {
-    font-size: 4rem;
+.carrito_icono {
+    width: 12rem;
     text-align: center;
+    margin: 2rem 0 1rem 8rem;
+}
+
+.carrito_titulo {
+    font-size: 3.5rem;
+    text-align: center;
+    transform: translateY(6rem); 
+    margin-left: 6rem;
 }
 
 .header_secciones {
     padding-left: 0;
     padding-right: 4rem;
+}
+
+.boton_oscuro {
+    display: none;
+}
+
+.div_oscuro {
+    margin-top: 0;
 }
 
 
@@ -29,14 +45,14 @@ h1 {
 
 .tarjeta_carrito {
     display: grid;
-    grid-template-columns: 1fr 0.9fr 1.1fr;
+    grid-template-columns: 0.8fr 1.1fr 1.2fr;
     align-items: center;
     text-align: center;
     border: 2px solid aqua;
 }
 
 .imagen_carrito {
-    width: 40%;
+    width: 15%;
     margin-inline: auto;
 }
 
@@ -47,7 +63,7 @@ h1 {
 }
 
 .nombre_producto {
-    font-size: 1.5rem;
+    font-size: 1.3rem;
     font-style: normal;
 }
 
@@ -64,10 +80,13 @@ h1 {
 
 .input_cantidad {
     width: 8%;
+    font-size: 1rem;
+    text-align: center;
 }
 
 .tacho {
     padding: 0 1rem;
+    font-size: 1.2rem;
 }
 
 .no_productos {
@@ -75,5 +94,6 @@ h1 {
     justify-content: center;
     align-items: center;
     font-size: 2.2rem;
+    text-align: center;
     margin-top: 4rem;
 }
