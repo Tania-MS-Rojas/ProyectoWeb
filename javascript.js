@@ -20,3 +20,21 @@ boton.addEventListener("click", () => {
 aplicarModo();
 
 
+
+const botonNavbar = document.getElementById('botonNavbar');
+const panelLateral = document.getElementById('panelLateral');
+const cerrarNavbar = document.getElementById('cerrarPanel');
+
+if (botonNavbar && panelLateral) {
+    botonNavbar.addEventListener("click", (evento) => {
+    panelLateral.classList.remove('cerrado')
+    });
+}
+
+if (cerrarNavbar && panelLateral) {
+    cerrarNavbar.addEventListener("click", (evento) => {
+        panelLateral.classList.add('cerrado');
+    });
+}
+
+

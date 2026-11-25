@@ -32,17 +32,21 @@
     </nav>
 
     <div class="nav2">
-        <select name="menu" onchange="location = this.value;">
-            <option value=""> ☰ </option>
-            <option value="index.html">Inicio</option>
-            <option value="./pages/nosotros.html">Nosotros</option>
-            <option value="./pages/productos.html">Productos</option>
-            <option value="./pages/servicios.html">Servicios</option>
-            <option value="./pages/accesorios.html">Accesorios</option>
-            <option value="./pages/contacto.html">Contacto</option>
-        </select>
-       <a href="./pages/carrito.html" target="_blank"><img src="./iconos/carrito blanco.png" class="carrito2" alt="Carrito"><div class="caja_contador2"><span id="contador2">0</span></div></a>
+        <span id="botonNavbar" class="boton-navbar">☰</span>
+        <a href="./pages/carrito.html" target="_blank"><img src="../iconos/carrito blanco.png" class="carrito2" alt="Carrito"><div class="caja_contador2"><span id="contador2">0</span></div></a>
     </div>
+
+    <aside id="panelLateral" class="panel-lateral panel-index cerrado">
+        <button id="cerrarPanel" class="cerrar-panel">✕</button>
+        <ul class="menu2">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="./pages/">Nosotros</a></li>
+            <li><a href="./pages/productos.html">Productos</a></li>
+            <li><a href="./pages/servicios.html">Servicios</a></li>
+            <li><a href="./pages/accesorios.html">Accesorios</a></li>
+            <li><a href="./pages/contacto.html">Contacto</a></li>
+        </ul>
+    </aside>
 
     <main>
         <!------------------------------------------------------MAIN--------------------------------------------------------------->

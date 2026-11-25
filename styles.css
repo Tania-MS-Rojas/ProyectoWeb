@@ -78,6 +78,10 @@ select {
     display: none;
 }
 
+.panel-lateral {
+    display: none;
+}
+
 
 /*---------------Barra de Navegación Media Queries-------------*/
 
@@ -93,23 +97,18 @@ select {
         display: none;    
     }
 
-    select {
-        display: block;
-        background-color: orangered;
-        width: 28%;
-        position: sticky;
-        top: 0;
-        z-index: 1000;
-        color: white;
-        font-weight: bold;
-        font-size: 1.2rem;
-        text-align: center;
-    }
-
     .nav2 {
         background-color: orangered;
         display: flex;
         justify-content: space-between;
+    }
+
+    .boton-navbar {
+        font-size: 2rem;
+        color: white;
+        margin-left: 1rem;
+        margin-top: -0.5rem;
+        cursor: pointer;
     }
 
     .carrito2 {
@@ -137,7 +136,49 @@ select {
         position: absolute;
         top: -1.9rem;
     }
-}    
+
+
+    .menu2 li{
+        list-style: none;
+        padding-top: 1rem;
+    }
+
+    .panel-lateral {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 328px;
+        width: 30%;
+        min-height: 100vh;
+        background-color: orangered;
+        font-family: 'Trade_Winds', sans-serif;
+        color: white;
+        padding-left: 1rem;
+    }
+
+    .cerrar-panel {
+        align-self: flex-end;
+        font-size: 1.2rem;
+        font-weight: bold;
+        color: white;
+        background-color: orangered;
+        border: none;
+        padding: 0 4px;
+    }
+
+    .panel-lateral.cerrado {
+        left: -300px;
+        transition: left 0,3seg ease;
+        z-index: 9999;
+    }
+
+    .panel-lateral.panel-index {
+        top: 455px;
+    }
+    
+}
+
+
 
 @media (max-width: 768px) {
     a {
