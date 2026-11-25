@@ -1,6 +1,7 @@
 const contador = document.getElementById("contador");
 const vaciar = document.getElementById("vaciar_carrito");
 const carritoContenedor = document.getElementById("carrito")
+const carritoPago = document.getElementById("carritoPago")
 
 
 function obtenerCarrito() {
@@ -15,8 +16,19 @@ function guardarCarrito(carrito){
 
 function actualizarContador() {
     if(!contador) return;
-    contador.textContent = obtenerCarrito().length;
+
+    const carrito = obtenerCarrito();
+    let cantidadProductos = 0;
+
+    carrito.forEach((producto) => {
+        cantidadProductos += Number(producto.cantidad);
+    });
+    contador.textContent = cantidadProductos;
+    
 }
+
+window.addEventListener("storage", actualizarContador);
+
 
 
 function agregarAlCarrito(idProducto) {
@@ -26,16 +38,18 @@ function agregarAlCarrito(idProducto) {
     if(!productoEncontrado) return;
 
     const carrito = obtenerCarrito();
-    carrito.push(productoEncontrado);
+
+    const indiceExistente = carrito.findIndex(item => item.id === idProducto);
+        if(indiceExistente !== -1) {
+            carrito[indiceExistente].cantidad ++;
+    } else {
+        productoEncontrado.cantidad = 1;
+        carrito.push({...productoEncontrado, cantidad: 1});        
+    };
+
     guardarCarrito(carrito);
     actualizarContador();
-
-     const indiceExistente = carrito.findIndex(item => item.id === producto.id);
-        if(indiceExistente !== -1) {
-            carrito[indiceExistente].cantidad ++;}
-        
 }
-
 
 if(vaciar) {
     vaciar.addEventListener("click", () => {
@@ -55,64 +69,107 @@ function renderizarCarrito() {
     if(productos.length == 0) {
         carritoContenedor.innerHTML = `
             <div>
-            <p class="no_productos">Tu carrito está vacío.</p>
+            <p class="no_productos">Tu carrito está vacío.<br>Cerrando...</p>
             </div>`
-            vaciar_carrito.style.display = "none";
+            carritoPago.style.display = "";
+            carritoPago.innerHTML = `<p class="total-vacio">$0,00</p>`;
+            vaciar.style.display = "none";
+            setTimeout(() => {
+            window.close();
+            }, 2500);
             return;
     } else {
         carritoContenedor.innerHTML = "";
+        let total = 0;
 
         productos.forEach((producto) => {
+            const subtotal = producto.precio * producto.cantidad;
+            total += subtotal;
 
             carritoContenedor.innerHTML += `
             <div class="tarjeta_carrito">
                 <img src="${producto.imagen}" alt="${producto.alt}" id="imagen${producto.id}" class="imagen_carrito">
                 <h3 class="nombre_producto">${producto.nombre}</h3>
                 <div class="precio_cantidad">
-                <input type="number" value="${producto.cantidad} min="1" max="50" class="input_cantidad">
-                <p class="span1">$${producto.precio}</p>
-                <button class="tacho">🗑️</button>
+                    <p class="span1">$${producto.precio}</p>
+                    <input type="number" value="${producto.cantidad}" min="1" max="50" class="input_cantidad">
+                    <p class="span1">$${subtotal}</p>
+                    <button onclick="eliminarProducto('${producto.id}')" class="tacho">🗑️</button>
                 </div>
             </div>
             `;
         });
+
+        const envio = document.querySelector("input:checked")?.value || "0";
+
+        carritoPago.innerHTML = `
+        <div class="total">
+            <h3>Subtotal: $${total}</h3>
+            <div class="opciones-envio">
+                <h4>Elegí el tipo de envío:</h4>
+                    <label>
+                    <input type="radio" name="envio" value="0" ${envio == "0" ? "checked" : ""}>
+                    Retiro en sucursal <span>(Gratis)</span>
+                    </label>
+                    <label>
+                    <input type="radio" name="envio" value="4000" ${envio == "4000" ? "checked" : ""}>
+                    Envío CABA - AMBA  <span>$4000</span>
+                    </label>
+                    <label>
+                    <input type="radio" name="envio" value="8000" ${envio == "8000" ? "checked" : ""}>
+                    Envío interior del país  <span>$8000</span>
+                    </label>
+                
+            </div>    
+            <h3 class="titulo-total">Total: $${total + Number(envio)}</h3>
+            <button class="boton">Finalizar Compra</button>
+        </div>
+        `;
+
+        carritoPago.onchange = (evento) => {
+            document.querySelector('.titulo-total').textContent = `Total: $${total + Number(evento.target.value)}`;
+        };
+
+        cambiarCantidad(productos);
     };
 }
+
+
+function cambiarCantidad(productos) {
+    document.querySelectorAll(".input_cantidad").forEach((input, index) => {
+            input.addEventListener("change", () => {
+                productos[index].cantidad = Number(input.value) || 1;
+                guardarCarrito(productos);
+                actualizarContador();
+                renderizarCarrito();
+            });
+        });
+}
+
+
+function eliminarProducto (idProducto) {
+    let carrito = obtenerCarrito();
+        carrito = carrito.filter(producto => producto.id !== idProducto);
+        guardarCarrito(carrito);
+        actualizarContador();
+        renderizarCarrito();
+    
+}
+
  
+window.addEventListener("storage",() => {
+    actualizarContador();
+    renderizarCarrito();
+    }
+);
+
 
 
 actualizarContador();
 renderizarCarrito();
 
 
-
-
-
-
-
-
-
-
-
-
-/*const catalogo = [
-    {id: "1", nombre: "Lobex", precio: 45000},
-    {id: "2", nombre: "Lobex Ultra", precio: 55000},
-    {id: "3", nombre: "Lobato", precio: 9000},
-    {id: "4", nombre: "Shampoo Neutro", precio: 5000},
-    {id: "5", nombre: "Shampoo Aires del Bosque", precio: 5000},
-    {id: "6", nombre: "Cepillo", precio: 6000},
-    {id: "7", nombre: "Cepillo Antipelos", precio: 6000},
-    {id: "8", nombre: "Pipeta Antipulgas", precio: 8000},
-    {id: "9", nombre: "Cepillo de Dientes", precio: 4000},
-    {id: "10", nombre: "Cortauñas", precio: 8000},
-    {id: "11", nombre: "Cuenco Comedero", precio: 10000},
-    {id: "12", nombre: "Cuenco Bebedero", precio: 10000},
-    {id: "13", nombre: "Juguete Mordedor", precio: 10000, variantes:["Hueso", "Luna", "Pata de pollo", "Palo"]},
-    {id: "14", nombre: "Cobertor Antidesgarro", precio: 25000, variantes:["1 cuerpo", "2 cuerpos", "3 cuerpos"]},
-
-]
-*/
+// queries carrito - menú mobile - calendario? - carrusel
 
 
 

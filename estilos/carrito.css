@@ -3,13 +3,15 @@
     height: 12rem;
     display: flex;
     align-content: center;
-    background-position: center 45%;
+    background-image: url('../imagenes/Portada_secciones2.png');
+    background-size: cover;
+    background-position: center 52%;
 }
 
 .carrito_icono {
     width: 12rem;
     text-align: center;
-    margin: 2rem 0 1rem 8rem;
+    margin: 2rem 0 1rem 12rem;
 }
 
 .carrito_titulo {
@@ -35,20 +37,28 @@
 
 /*--------------------Carrito------------------------------*/
 
-#carrito {
+.carrito-general {
+    display:grid;
+    grid-template-columns: 1.45fr 0.55fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.productos-carrito {
     display: flex;
     flex-direction: column;
-    margin-top: 4rem;
+    margin-top: 3rem;
     gap: 2rem;
+    border-right: 1px solid gainsboro;
 }
 
 
 .tarjeta_carrito {
     display: grid;
-    grid-template-columns: 0.8fr 1.1fr 1.2fr;
+    grid-template-columns: 0.7fr 1fr 1.3fr;
     align-items: center;
     text-align: center;
-    border: 2px solid aqua;
+    border-bottom: 1px dashed gainsboro;
 }
 
 .imagen_carrito {
@@ -96,4 +106,65 @@
     font-size: 2.2rem;
     text-align: center;
     margin-top: 4rem;
+}
+
+/*------------------------Carrito Total----------------------*/
+
+.total {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-self: end;
+    margin-top: 1.5rem;
+    margin-right: 4.5rem;
+    margin-bottom: 4rem;
+    font-family: 'Wittgenstein', sans-serif;
+    color: rgb(82, 88, 88);
+    font-size: 1.2rem;
+    border-top: 1px solid gainsboro;
+}
+
+.opciones-envio {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin-bottom: 1rem;
+}
+
+.total h3 {
+    color: orangered;
+    padding-top: 1rem;
+}
+
+.opciones-envio input {
+    margin-right: 1rem;
+}
+
+.opciones-envio span {
+    color: orangered;
+}
+
+h4 {
+    font-family: 'Wittgenstein', sans-serif;
+    color: rgb(82, 88, 88);
+    border-top: 1px solid gainsboro;
+    margin: 1rem 0;
+    padding: 1.2rem 0 0.6rem 0;
+}
+
+.total .boton {
+    margin-inline: auto;
+
+}
+
+.titulo-total {
+    border-top: 1px solid gainsboro;
+}
+
+.total-vacio {
+    font-size: 3rem;
+    color: gainsboro;
+    text-align: center;
+    margin-top: 7rem;
+    margin-right: 3rem;
 }

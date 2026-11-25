@@ -43,7 +43,7 @@ function renderizar(catalogoVisible) {
                 <button onclick="agregarAlCarrito('${producto.id}')" class="boton agregar-carrito">Comprar</button>
             </div>
             `;
-            
+           
         });
 
         catalogoVisible.forEach((producto) => {
@@ -117,11 +117,18 @@ function abrirModal(producto) {
     document.getElementById('modal').classList.add('visible');
 }
 
+
+
 function cerrarModal() {
     document.getElementById('modal').classList.remove('visible');
 }
 
-document.getElementById('cerrarModal').addEventListener("click", cerrarModal);
+const botonCerrarModal = document.getElementById("cerrarModal");
+    if (botonCerrarModal) {
+        botonCerrarModal.addEventListener("click", cerrarModal);
+    }
+
+
 
 
 
