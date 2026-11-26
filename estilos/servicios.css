@@ -167,6 +167,39 @@
     margin-bottom: 4rem;
 }
 
+.divisor {
+    display: flex;
+    align-items: center;
+}
+
+.divisor::before, .divisor::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: rgb(187, 186, 186);
+}
+
+.linea {
+    padding-inline: 1rem;
+}
+
+.texto-reservar {
+    margin-top: 1rem;
+    text-align: justify;
+}
+
+.contactar {
+    color: orangered;
+    text-decoration: underline;
+    font-size: 1.4rem;
+}
+
+.whatsappVerde {
+    width: 1.2rem;
+    margin-left: 0.5rem;
+    margin-right: 0.1rem;
+}
+
 
 .aclaraciones p {
     font-size: 1.2rem;
@@ -187,6 +220,7 @@ td {
     padding: 0 1rem;
     color: rgb(82, 88, 88);
 }
+
 
 /*------------Mapa y parte de Reservas Media Queries--------------*/
 

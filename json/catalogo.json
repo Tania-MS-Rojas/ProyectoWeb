@@ -108,7 +108,7 @@
     {"id": "14", 
     "nombre": "Juguete Mordedor", 
     "precio": 10000, 
-    "imagen": "../imagenes/10-b Juguete Mordedor (Luna) Claro de Luna.png",
+    "imagen": "../imagenes/11-a Juguete Mordedor (Luna) Claro de Luna.png",
     "alt": "Juguete mordedor forma de luna", 
     "categoria": "juguetes",    
     "descripcion": "Juguete mordedor con forma de luna, realizado con caucho de alta resistencia. Ayuda a reducir la ansiedad."   
@@ -117,7 +117,7 @@
     {"id": "15", 
     "nombre": "Juguete Mordedor", 
     "precio": 10000, 
-    "imagen": "../imagenes/10-c Juguete mordedor (Pata de pollo) Claro de Luna.png",
+    "imagen": "../imagenes/12-a Juguete mordedor (Pata de pollo) Claro de Luna.png",
     "alt": "Juguete mordedor forma de pata de pollo", 
     "categoria": "juguetes",    
     "descripcion": "Juguete mordedor con forma de pata de pollo, realizado con caucho de alta resistencia. Ayuda a reducir la ansiedad."   
@@ -126,7 +126,7 @@
     {"id": "16", 
     "nombre": "Juguete Mordedor", 
     "precio": 10000, 
-    "imagen": "../imagenes/10-d Juguete Mordedor (Palo) Claro de Luna.png",
+    "imagen": "../imagenes/13-a Juguete Mordedor (Palo) Claro de Luna.png",
     "alt": "Juguete mordedor forma de palo/rama",
     "categoria": "juguetes",    
     "descripcion": "Juguete mordedor con forma de palo o rama, realizado con caucho de alta resistencia. Ayuda a reducir la ansiedad."   
@@ -135,7 +135,7 @@
     {"id": "17", 
     "nombre": "Cobertor Antidesgarro", 
     "precio": 25000, 
-    "imagen": "../imagenes/11-a Cobertor Antidesgarro para sofá 1 cuerpo.png",
+    "imagen": "../imagenes/14-a Cobertor Antidesgarro para sofá 1 cuerpo.png",
     "alt": "Cobertor antidesgarro para sillón de un cuerpo",
     "categoria": "hogar",
     "descripcion": "Cobertor antidesgarro para sillones. Tejido de alta durabilidad en color arena. Alta resistencia al desgarro. Fácil colocación y lavado. Para sillones de un cuerpo."
@@ -145,7 +145,7 @@
     {"id": "18", 
     "nombre": "Cobertor Antidesgarro", 
     "precio": 25000, 
-    "imagen": "../imagenes/11-c Cobertor Antidesgarro Claro de Luna (2 cuerpos).png",
+    "imagen": "../imagenes/15-a Cobertor Antidesgarro Claro de Luna (2 cuerpos).png",
     "alt": "Cobertor antidesgarro para sillón de dos cuerpos",
     "categoria": "hogar",
     "descripcion": "Cobertor antidesgarro para sillones. Tejido de alta durabilidad en color arena. Alta resistencia al desgarro. Fácil colocación y lavado. Para sillones de dos cuerpos."
@@ -154,7 +154,7 @@
     {"id": "19", 
     "nombre": "Cobertor Antidesgarro", 
     "precio": 25000, 
-    "imagen": "../imagenes/11-e Cobertor Anti Desgarro para Sofá de Tres Cuerpos.png",
+    "imagen": "../imagenes/16-a Cobertor Anti Desgarro para Sofá de Tres Cuerpos.png",
     "alt": "Cobertor antidesgarro para sillón de tres cuerpos",
     "categoria": "hogar",
     "descripcion": "Cobertor antidesgarro para sillones. Tejido de alta durabilidad en color arena. Alta resistencia al desgarro. Fácil colocación y lavado. Para sillones de tres cuerpos."

@@ -170,14 +170,21 @@ table {
 
 /*-----------------------------------Reseñas---------------------------------------*/
 
-.resenas {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: auto;
-    place-items: center;
-    margin: 6rem 3rem;
-
+.carrusel {
+    display: flex;
+    margin-bottom: 6rem;
 }
+
+.resenas {
+    display:flex;
+    overflow-x: hidden;
+    gap: 3rem;
+    width: 90%;
+    max-width: 100%;
+    margin-inline: 2.8rem;
+    scroll-behavior: smooth;
+}
+
 
 .estrellas {
     display: flex;
@@ -189,48 +196,52 @@ h5 {
     color: orange;
 }
 
-.resena1, .resena2, .resena3 {
+
+.resena {
     font-size: 2.5vw;
     font-style: italic;
-    width: 80%;
-    height: 100%;
+    width: 30%;
+    height: auto;
+    min-width: 32rem;
     border: 2px solid gainsboro;
     display: flex;
     flex-direction: column;
     padding: 1rem;
+    box-sizing: border-box;
     
 }
 
-.resena1:hover, .resena2:hover, .resena3:hover {
-    width:100%;
+
+.texto {
+    font-size: 1.15rem;
 }
 
-.resena1 {
-    grid-column: 1;
- }
-
-
-.resena2 {
-    grid-column: 2;
- }
-
-.resena3 {
-    grid-column: 3;
-}
-
-
-.texto1, .texto2, .texto3 {
-    font-size: 1rem;
-}
-
-
-.foto_cliente1, .foto_cliente2, .foto_cliente3 {
+/* agregado   AGREGAR EN MEDIA QUERIES*/  
+.foto_cliente {
     border-radius: 50% 50%;
     width: 27%;
     height: auto;
     margin-bottom: 1.2rem;
     object-fit: contain;
 }
+
+.atras, .adelante {
+    font-size: 3rem;
+    color: rgb(243, 103, 52);
+    width: 4rem;
+    height: 4rem;
+    border: none;
+    align-self: center;
+}
+
+.atras {
+    margin-left: 2rem;
+}
+
+.adelante {
+    margin-right: 2rem;
+}
+
 
 
 
@@ -247,18 +258,15 @@ h5 {
         margin-top: 2rem;
     }
 
-    .resena1, .resena2, .resena3 {
+    .resena {
         width: 48%;
         height: 100%;
     }
 
-    .resena1:hover, .resena2:hover, .resena3:hover {
-        width:50%;
-    }
-
+/*
     .resena1, .resena2 {
         margin-bottom: 2rem;
-    }
+    }*/
 
     h5 {
         font-size: 2.5rem;
@@ -275,15 +283,12 @@ h5 {
         margin-inline: auto;
     }
 
-    .resena1, .resena2, .resena3 {
+    .resena {
         width: 80%;
         height: 100%;
         font-size: 6vw;
         }
 
-    .resena1:hover, .resena2:hover, .resena3:hover {
-        width:90%;
-    }
 }
 
 @media (max-width: 480px) {
@@ -297,7 +302,7 @@ h5 {
         margin-inline: auto;
     }
 
-    .resena1, .resena2, .resena3 {
+    .resena {
         width: 85%;
         height: 100%;
         font-size: 6vw;

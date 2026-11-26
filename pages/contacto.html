@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="../estilos/contacto.css">
 <script src="../javascript.js" defer></script>
 <script src="../javascript/carrito.js" defer></script>
+<script src="../javascript/contacto.js" defer></script>
 <title>El Licántropo</title>
 </head>
 
@@ -98,33 +99,69 @@
         <section>
             <h3>Lo que dicen nuestros clientes</h3>
             
-                <div class="resenas">
+            <div class="carrusel">
+            <button onclick="mover(-1)" class="atras">❮</button>
+                <div id="resenas" class="resenas">
 
-                    <div class="resena1"> 
+                    <div class="tarjeta resena"> 
                         <div class="estrellas">  
-                        <img src="../imagenes/Messi.png" alt="cliente masculino" class="foto_cliente1">
+                        <img src="../imagenes/Messi.png" alt="cliente masculino" class="foto_cliente">
                         <h5>★★★★★</h5>
                         </div>
-                        <p class="texto1">"Desde muy chico probé varios fármacos y la semana de luna llena me cansaba más al entrenar. Desde que probé Lobex Ultra® que no me doy cuenta en qué semana estoy. Muy recomendado para entrenamientos de alto rendimiento."</p>
+                        <p class="texto">"Desde muy chico probé varios fármacos y la semana de luna llena me cansaba más al entrenar. Desde que probé Lobex Ultra® que no me doy cuenta en qué semana estoy. Muy recomendado para entrenamientos de alto rendimiento."</p>
                     </div>
 
-                    <div class="resena2">
+                    <div class="tarjeta resena">
                         <div class="estrellas">
-                        <img src="../imagenes/Gal Gadot.png" alt="cliente femenina" class="foto_cliente2">
+                        <img src="../imagenes/Gal Gadot.png" alt="cliente femenina" class="foto_cliente">
                         <h5>★★★★★</h5>
                         </div>
-                        <p class="texto2">"Como hija de hombre lobo siempre tuve dolores de cabeza y cambios de humor durante la luna llena. Tomaba analgésicos comunes, pero desde que probé Lobato® mejoró no sólo el dolor, sino también el estado de ánimo. Lo super recomiendo."</p>
+                        <p class="texto">"Como hija de hombre lobo siempre tuve dolores de cabeza y cambios de humor durante la luna llena. Tomaba analgésicos comunes, pero desde que probé Lobato® mejoró no sólo el dolor, sino también el estado de ánimo. Lo super recomiendo."</p>
                     </div>    
 
-                    <div class="resena3">
+                    <div class="tarjeta resena">
                         <div class="estrellas">
-                        <img src="../imagenes/Cara Dune.png" alt="cliente femenina" class="foto_cliente3">
+                        <img src="../imagenes/Cara Dune.png" alt="cliente femenina" class="foto_cliente">
                         <h5>★★★★★</h5>
                         </div>
-                        <p class="texto3">"Siempre fui una loba particularmente salvaje en mis conversiones, y viví con el temor de escaparme. Desde que probé las instalaciones de El Licántropo, que me convierto con total
+                        <p class="texto">"Siempre fui una loba particularmente salvaje en mis conversiones, y viví con el temor de escaparme. Desde que probé las instalaciones de El Licántropo, que me convierto con total
                         tranquilidad, sabiendo que me están supervisando y están ahí para cuidarme. 100% recomendado."</p>
                     </div>
-                </div>        
+
+                    <div class="tarjeta resena">
+                        <div class="estrellas">
+                        <img src="../imagenes/Chadwick Boseman.jpeg" alt="cliente masculino" class="foto_cliente">
+                        <h5>★★★★★</h5>
+                        </div>
+                        <p class="texto">"Disfruto mucho de mis días de hombre lobo, y me gusta pasarlos en un lugar adecuado. Por eso me encantan sus instalaciones, tienen todo lo que un lobo necesita.  Recomiendo 👍."</p>
+                    </div>
+
+                    <div class="tarjeta resena">
+                        <div class="estrellas">
+                        <img src="../imagenes/George Harrison.jpg" alt="cliente masculino" class="foto_cliente">
+                        <h5>★★★★★</h5>
+                        </div>
+                        <p class="texto">"Me encantan sus productos, me sorprende su eficacia. En mis tiempos la supresión era parcial, siempre te quedaba algún bigote o las orejas peludas. Con El Licántropo la supresión es total. Muy eficaz."</p>
+                    </div>
+
+                    <div class="tarjeta resena">
+                        <div class="estrellas">
+                        <img src="../imagenes/Kara Thrace.jpg" alt="cliente femenina" class="foto_cliente">
+                        <h5>★★★★★</h5>
+                        </div>
+                        <p class="texto">"Por mi trabajo viajo mucho y paso temporadas en distintos lugares, pero no importa dónde esté, los envíos de El Licántropo siempre llegan en tiempo y forma. Muy buenos productos y logística internacional."</p>
+                    </div>
+
+                    <div class="tarjeta resena">
+                        <div class="estrellas">
+                        <img src="../imagenes/Patti Smith.jpg" alt="cliente femenina" class="foto_cliente">
+                        <h5>★★★★★</h5>
+                        </div>
+                        <p class="texto">"Me mordieron cuando era muy chiquita, y en esa época no era bien visto estar convertida en público. Los supresores, a lo largo de los años no eran muy buenos, así que siempre me escondía durate esa semana. Ahora uso Lobex®, me convierto en una loba manteniendo mi personalidad, y salgo al mundo sin problemas."</p>
+                    </div>
+                </div> 
+                <button onclick="mover(1)" class="adelante">❯</button> 
+            </div>      
         </section>
 
     </main>

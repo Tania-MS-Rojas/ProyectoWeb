@@ -169,7 +169,7 @@ actualizarContador();
 renderizarCarrito();
 
 
-// queries carrito - menú mobile - calendario? - carrusel
+// queries carrito - menú mobile queries - carrusel
 
 
 
