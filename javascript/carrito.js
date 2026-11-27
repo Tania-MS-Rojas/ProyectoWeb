@@ -91,9 +91,9 @@ function renderizarCarrito() {
                 <img src="${producto.imagen}" alt="${producto.alt}" id="imagen${producto.id}" class="imagen_carrito">
                 <h3 class="nombre_producto">${producto.nombre}</h3>
                 <div class="precio_cantidad">
-                    <p class="span1">$${producto.precio}</p>
+                    <p class="span1">$${producto.precio.toLocaleString('es-AR')}</p>
                     <input type="number" value="${producto.cantidad}" min="1" max="50" class="input_cantidad">
-                    <p class="span1">$${subtotal}</p>
+                    <p class="span1">$${subtotal.toLocaleString('es-AR')}</p>
                     <button onclick="eliminarProducto('${producto.id}')" class="tacho">🗑️</button>
                 </div>
             </div>
@@ -101,10 +101,11 @@ function renderizarCarrito() {
         });
 
         const envio = document.querySelector("input:checked")?.value || "0";
+        const totalConEnvio = total + Number(envio)
 
         carritoPago.innerHTML = `
         <div class="total">
-            <h3>Subtotal: $${total}</h3>
+            <h3>Subtotal: $${total.toLocaleString('es-AR')}</h3>
             <div class="opciones-envio">
                 <h4>Elegí el tipo de envío:</h4>
                     <label>
@@ -113,15 +114,19 @@ function renderizarCarrito() {
                     </label>
                     <label>
                     <input type="radio" name="envio" value="4000" ${envio == "4000" ? "checked" : ""}>
-                    Envío CABA - AMBA  <span>$4000</span>
+                    Envío CABA - AMBA  <span>$4.000</span>
                     </label>
                     <label>
                     <input type="radio" name="envio" value="8000" ${envio == "8000" ? "checked" : ""}>
-                    Envío interior del país  <span>$8000</span>
+                    Envío interior del país  <span>$8.000</span>
+                    </label>
+                    <label>
+                    <input type="radio" name="envio" value="16000" ${envio == "16000" ? "checked" : ""}>
+                    Envío internacional  <span>$16.000</span>
                     </label>
                 
             </div>    
-            <h3 class="titulo-total">Total: $${total + Number(envio)}</h3>
+            <h3 class="titulo-total">Total: $${totalConEnvio.toLocaleString('es-AR')}</h3>
             <button class="boton">Finalizar Compra</button>
         </div>
         `;
@@ -169,7 +174,7 @@ actualizarContador();
 renderizarCarrito();
 
 
-// queries carrito - menú mobile queries - carrusel
+// queries carrito, contacto, servicios - menú mobile queries - carrusel en productos?
 
 
 

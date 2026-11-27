@@ -526,6 +526,7 @@ footer img {
     font-size: 1rem;
     font-family: 'Trade_Winds', sans-serif;
     color: white;
+    border-radius: 0.5rem;
     background-color: rgb(23, 62, 119);
 }
 

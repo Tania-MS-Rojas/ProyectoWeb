@@ -39,7 +39,7 @@ function renderizar(catalogoVisible) {
                 <img src="${producto.imagen}" alt="${producto.alt}" id="imagen${producto.id}" class="imagen_producto">
                 <h3>${producto.nombre}</h3>
                 <a id="verDescripcion-${producto.id}" class="ver-descripcion">Ver descripción</a>
-                <p class="span1">$${producto.precio}</p>
+                <p class="span1">$${producto.precio.toLocaleString('es-AR')}</p>
                 <button onclick="agregarAlCarrito('${producto.id}')" class="boton agregar-carrito">Comprar</button>
             </div>
             `;

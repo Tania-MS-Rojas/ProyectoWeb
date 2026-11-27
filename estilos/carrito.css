@@ -78,8 +78,10 @@
 }
 
 .precio_cantidad {
-    display: flex;
-    justify-content: space-around;
+    display: grid;
+    grid-template-columns: 2fr 1fr 2fr 1fr;
+    justify-content: center;
+    margin-right: 2rem;
 }
 
 .boton {
@@ -89,14 +91,16 @@
 }
 
 .input_cantidad {
-    width: 8%;
+    width: 50%;
     font-size: 1rem;
     text-align: center;
+    margin-inline: 1.5rem;
 }
 
 .tacho {
-    padding: 0 1rem;
+    width: 50%;
     font-size: 1.2rem;
+    margin-left: 1rem;
 }
 
 .no_productos {
@@ -116,7 +120,7 @@
     align-items: center;
     align-self: end;
     margin-top: 1.5rem;
-    margin-right: 4.5rem;
+    margin-right: 2rem;
     margin-bottom: 4rem;
     font-family: 'Wittgenstein', sans-serif;
     color: rgb(82, 88, 88);
@@ -137,7 +141,7 @@
 }
 
 .opciones-envio input {
-    margin-right: 1rem;
+    margin-right: 0.5rem;
 }
 
 .opciones-envio span {
