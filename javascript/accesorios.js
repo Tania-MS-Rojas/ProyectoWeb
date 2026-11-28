@@ -36,7 +36,7 @@ function renderizar(catalogoVisible) {
 
             contenedor.innerHTML += `
             <div class="tarjeta">
-                <img src="${producto.imagen}" alt="${producto.alt}" id="imagen${producto.id}" class="imagen_producto">
+                <img src="${producto.imagen[0]}" alt="${producto.alt}" id="imagen${producto.id}" class="imagen_producto">
                 <h3>${producto.nombre}</h3>
                 <a id="verDescripcion-${producto.id}" class="ver-descripcion">Ver descripción</a>
                 <p class="span1">$${producto.precio.toLocaleString('es-AR')}</p>
@@ -48,13 +48,23 @@ function renderizar(catalogoVisible) {
 
         catalogoVisible.forEach((producto) => {
             const verDescripcion = document.getElementById(`verDescripcion-${producto.id}`);
-
+            
             if(verDescripcion) {
                 verDescripcion.addEventListener ("click", () => {
                     abrirModal(producto);
                 });
             }
         });  
+        /*Prueba modal2------------*/
+        catalogoVisible.forEach((producto) => {
+            const verCarrusel = document.getElementById(`imagen${producto.id}`);
+            
+            if(verCarrusel) {
+                verCarrusel.addEventListener ("click", () => {
+                    abrirModal2(producto);
+                });
+            }
+        });
         
 }
 
@@ -109,11 +119,11 @@ buscador?.addEventListener("input", () => {
 /*-------------------Modal--------------------------*/
 
 function abrirModal(producto) {
-    document.getElementById('modalImagen').src = producto.imagen;
+    document.getElementById('modalImagen').src = producto.imagen[0];
     document.getElementById('modalImagen').alt = producto.alt;
     document.getElementById('modalNombre').textContent = producto.nombre;
     document.getElementById('modalDescripcion').innerHTML = producto.descripcion; //Inner y no text para que me tome el <em>//
-    document.getElementById('modalPrecio').textContent = `$${producto.precio}`;
+    document.getElementById('modalPrecio').textContent = `$${producto.precio.toLocaleString('es-AR')}`;
     document.getElementById('modal').classList.add('visible');
 }
 
@@ -129,7 +139,29 @@ const botonCerrarModal = document.getElementById("cerrarModal");
     }
 
 
+/*-------------------Modal 2--------------------------*/ /*FALTA DETERMINAR EL CLICK QUE ABRE MODAL*/
+
+function abrirModal2(producto) {
+    document.getElementById('modalImagen2').src = producto.imagen[0];
+    document.getElementById('modalImagen2').alt = producto.alt;
+
+    document.getElementById('modal2').classList.add('visible');
+}
+
+
+
+function cerrarModal2() {
+    document.getElementById('modal2').classList.remove('visible');
+}
+
+const botonCerrarModal2 = document.getElementById("cerrarModal2");
+    if (botonCerrarModal2) {
+        botonCerrarModal2.addEventListener("click", cerrarModal2);
+    }
+
+
 
 
 
 cargarProductos();
+
