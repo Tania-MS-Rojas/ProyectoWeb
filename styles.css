@@ -682,7 +682,7 @@ body.modo_oscuro {
         color: white;
     }
 
-    h1, h2, h5, .servicios, .tabla, th, td, label {
+    h1, h2, h4, h5, .servicios, .tabla, th, td, label {
         color: white;
     } 
     

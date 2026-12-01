@@ -2,21 +2,21 @@
     {"id": "1", 
     "nombre": "Lobex", 
     "precio": 45000, 
-    "imagen": "../imagenes/1- Lobex.png",
+    "imagen": ["../imagenes/1- Lobex.png"],
     "alt": "Medicamento Lobex. Conversión controlada."
     },
 
     {"id": "2", 
     "nombre": "Lobex Ultra", 
     "precio": 55000, 
-    "imagen": "../imagenes/2- Lobex Ultra.png",
+    "imagen": ["../imagenes/2- Lobex Ultra.png"],
     "alt": "Medicamento Lobex Ultra. Supresor de conversión."
     },
 
     {"id": "3", 
     "nombre": "Lobato", 
     "precio": 9000, 
-    "imagen": "../imagenes/3- Lobato.png",
+    "imagen": ["../imagenes/3- Lobato.png"],
     "alt": "Medicamento Lobato. Analgésico y estabilizador anímico."
     },
 
