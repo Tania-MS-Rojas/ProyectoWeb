@@ -1,3 +1,4 @@
+/*----------------------------------Carga y Guardado de Carrito---------------------------*/
 const contador = document.getElementById("contador");
 const vaciar = document.getElementById("vaciar_carrito");
 const carritoContenedor = document.getElementById("carrito")
@@ -13,6 +14,8 @@ function guardarCarrito(carrito){
     localStorage.setItem("carrito", JSON.stringify(carrito));
 }
 
+
+/*------------------------------------Actualizar Carrito-------------------------------*/
 
 function actualizarContador() {
     if(!contador) return;
@@ -30,7 +33,7 @@ function actualizarContador() {
 window.addEventListener("storage", actualizarContador);
 
 
-
+/*--------------------------------Agregar al Carrito-------------------------------------*/
 function agregarAlCarrito(idProducto) {
 
     const productoEncontrado = catalogo.find(producto => producto.id === idProducto);
@@ -60,6 +63,8 @@ if(vaciar) {
 }
 
 
+/*----------------------------------------Renderizar Carrito----------------------------------*/
+
 function renderizarCarrito() {
 
     if (!carritoContenedor) return;
@@ -88,7 +93,7 @@ function renderizarCarrito() {
 
             carritoContenedor.innerHTML += `
             <div class="tarjeta_carrito">
-                <img src="${producto.imagen}" alt="${producto.alt}" id="imagen${producto.id}" class="imagen_carrito">
+                <img src="${producto.imagen[0]}" alt="${producto.alt}" id="imagen${producto.id}" class="imagen_carrito">
                 <h3 class="nombre_producto">${producto.nombre}</h3>
                 <div class="precio_cantidad">
                     <p class="span1">$${producto.precio.toLocaleString('es-AR')}</p>
@@ -105,7 +110,7 @@ function renderizarCarrito() {
 
         carritoPago.innerHTML = `
         <div class="total">
-            <h3>Subtotal: $${total.toLocaleString('es-AR')}</h3>
+            <h3 class="subtotal">Subtotal: $${total.toLocaleString('es-AR')}</h3>
             <div class="opciones-envio">
                 <h4>Elegí el tipo de envío:</h4>
                     <label>
@@ -139,6 +144,7 @@ function renderizarCarrito() {
     };
 }
 
+/*---------------------------Cambiar Cantidad-----------------------------------*/
 
 function cambiarCantidad(productos) {
     document.querySelectorAll(".input_cantidad").forEach((input, index) => {
@@ -151,6 +157,8 @@ function cambiarCantidad(productos) {
         });
 }
 
+
+/*--------------------------Eliminar Producto--------------------------------*/
 
 function eliminarProducto (idProducto) {
     let carrito = obtenerCarrito();
@@ -174,7 +182,7 @@ actualizarContador();
 renderizarCarrito();
 
 
-// queries carrito, contacto, servicios - menú mobile queries - carrusel en productos?
+
 
 
 

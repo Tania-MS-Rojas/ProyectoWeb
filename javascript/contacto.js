@@ -1,11 +1,10 @@
-//archivo agregado
-
 let pasaje = 0;
 
 function mover(direccion) {
     const pasarela = document.getElementById('resenas');
     const totalResenas = document.querySelectorAll('.tarjeta').length;
-    const final = (totalResenas -3) /2;
+    const final = Math.round(pasarela.scrollWidth / pasarela.offsetWidth);
+    /*const final = (totalResenas -3) /2;*/
 
     pasaje = pasaje + direccion;
 
@@ -15,6 +14,7 @@ function mover(direccion) {
         pasaje = final;
     };
 
-    pasarela.scrollLeft = pasaje * 1120;
+    pasarela.scrollLeft = pasaje * (pasarela.offsetWidth);
+    /* pasarela.scrollLeft = pasaje * 1120;*/
 };
 

@@ -53,7 +53,7 @@ h3 {
 
 
 
-/*---------------------Media Queries----------------------------*/
+/*---------------------Renderizado Media Queries----------------------------*/
 
 @media (max-width: 1279px) {
     #contenedor-productos {
@@ -101,6 +101,7 @@ h3 {
         margin-bottom: 1.8rem;
     }
 }
+
 
 @media (max-width: 420px) {
     .imagen_producto  {
@@ -199,14 +200,8 @@ h3 {
     opacity: 0;
     pointer-events: none;
     position: fixed;
-    z-index: 2000;
-    background-color: black;
-}
-
-.modal2 img {
-    width: 87%;
-    align-self: center;
-    margin-inline: auto;
+    z-index: 9999;
+    background-color: rgba(0,0,0,0.80);
 }
 
 
@@ -222,14 +217,19 @@ h3 {
     height: 4rem;
     border: none;
     align-self: center;
+    position: absolute;
+    z-index: 9999;
+    top: 50%;
+    transform: translateY(-50%); 
+    cursor: pointer;
 }
 
 .adelante {
-    margin-left: 3rem;
+    right: 4rem;
 }
 
 .atras {
-    margin-right: 3rem;
+    left: 4rem;
 }
 
 
@@ -239,8 +239,34 @@ h3 {
     font-weight: bold;
     color: orangered;
     padding-inline: 4px;
-    margin-top: 0.5rem;
-    margin-right: -3rem;
+    top: 1rem;
+    right: 1.5rem;
+    position: absolute;
+}
+
+/*----------------------Carrusel-----------------------------*/
+
+.carrusel {
+    position: relative;
+    overflow: hidden;
+    height: 98vh;
+    width: 100%;
+}
+
+.pista {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.pista img {
+    display: block;
+    flex: 0 0 100%;
+    height: 98vh;
+    width: 100%;
+    min-width: 100%;
+    object-fit: contain;
+    object-position: center;
+    box-sizing: border-box;
 }
 
 
@@ -335,21 +361,143 @@ h3 {
     }
 }
 
+/*---------------------Modal2 y Carrusel Media queries------------*/
 
-/*----------------------Carrusel-----------------------------*/
+@media (max-width: 1440px) {
+    .atras, .adelante {
+        width: 3rem;
+    }
 
-.carrusel {
-    display: flex;
-    justify-content: center;
+    .adelante  {
+        right: 3rem;
+    }
+
+    .atras  {
+        left: 3rem;
+    }
+
+    .pista {
+        width: 100%;
+    }
+
+    .pista img {
+        width: 105%;
+        padding-inline: 6rem;
+    }
+
 }
 
-.pista {
-    display: flex;
-    justify-content: center;
+@media (max-width: 1200px) {
+    .atras, .adelante {
+        width: 3rem;
+    }
+
+    .adelante  {
+        right: 2.5rem;
+    }
+
+    .atras  {
+        left: 2.5rem;
+    }
+
+    .pista img {
+        height: 100vh;
+    }
 }
 
+@media (max-width: 1024px) {
+    .atras, .adelante {
+        width: 2rem;
+    }
 
-/*-----------Media Queries Filtro y Buscador--------------------*/
+    .adelante  {
+        right: 2rem;
+    }
+
+    .atras  {
+        left: 2rem;
+    }
+
+    .pista img {
+        width: 110%;  
+    }
+}
+
+@media (max-width: 768px) {
+    .atras, .adelante {
+        width: 1.8rem;
+        height: 2.4rem;
+        font-size: 2rem;
+    }
+
+    .adelante  {
+        right: 1.8rem;
+    }
+
+    .atras  {
+        left: 1.8rem;
+    }
+
+    .pista img {
+        width: 120%;
+    }
+
+    .modal2 {
+        height: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .adelante  {
+        right: 1.5rem;
+    }
+
+    .atras  {
+        left: 1.5rem;
+    }
+
+    .pista img {
+        width: 130%;
+    }
+}
+
+@media (max-width: 500px) {
+    .atras, .adelante {
+        width: 1.5rem;
+    }
+
+    .pista img {
+        width: 140%;
+        padding-inline: 4rem;
+    }
+}
+
+@media (max-width: 420px) {
+    .atras, .adelante {
+        width: 1.2rem;
+        height: 2.3rem;
+        font-size: 1.5rem;
+    }
+
+    .pista img {
+        width: 160%;
+        padding-inline: 3.5rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .atras, .adelante {
+        width: 1.2rem;
+        height: 2.3rem;
+        font-size: 1.5rem;
+    }
+
+    .pista img {
+        width: 160%;
+    }
+}
+
+/*-------------------Filtro y Buscador--------------------*/
 
 #filtro-categoria {
     display: revert; /*Tengo select display:none en el navbar2*/
@@ -367,6 +515,7 @@ h3 {
     display: flex;
     flex-direction: column;
     width: 16%;
+    margin-top: 1.3rem;
 }
 
 #buscador {
@@ -383,7 +532,7 @@ h3 {
 
 
 
-/*----------------------------Filtro y Buscador---------------------------*/
+/*-----------------------Media Queries Filtro y Buscador---------------------*/
 
 @media (max-width: 1750px) {
     #filtro-categoria {
@@ -450,7 +599,7 @@ h3 {
     .buscador_y_filtro {
         width: 40%;
         margin-inline: auto;
-        margin-bottom: 3rem;
+        margin-bottom: 1.8rem;
     }
 
     #buscador {
@@ -466,6 +615,7 @@ h3 {
 @media (max-width: 500px) {
     .buscador_y_filtro {
         width: 44%;
+        margin-top: 4rem;
     }
 
     .mensaje-buscados {
@@ -475,7 +625,6 @@ h3 {
 
 @media (max-width: 420px) {
     .buscador_y_filtro {
-        margin-top: 1rem;
         width: 52%;
     }
 

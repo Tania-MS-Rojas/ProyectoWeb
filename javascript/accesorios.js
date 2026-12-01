@@ -139,16 +139,54 @@ const botonCerrarModal = document.getElementById("cerrarModal");
     }
 
 
-/*-------------------Modal 2--------------------------*/ /*FALTA DETERMINAR EL CLICK QUE ABRE MODAL*/
+/*-------------------Modal 2 con carrusel--------------------------*/
 
-function abrirModal2(producto) {
-    document.getElementById('modalImagen2').src = producto.imagen[0];
-    document.getElementById('modalImagen2').alt = producto.alt;
+const pista = document.querySelector('.pista');
+const carrusel = document.querySelector('.carrusel');
+const atras = document.querySelector('.atras');
+const adelante = document.querySelector('.adelante');
 
-    document.getElementById('modal2').classList.add('visible');
+let indice = 0;
+let total = 0;
+
+function mostrar() {
+    if(!carrusel || !pista) return;
+
+    const anchoSlide = carrusel.clientWidth;
+    pista.style.transform = `translateX(-${indice * anchoSlide}px)`;
 }
 
+function abrirModal2(producto) {
+    pista.innerHTML = "";
+    producto.imagen.forEach((imagenes) => {
+        pista.innerHTML += `<img src="${imagenes}" alt="${producto.alt}">`
+    });
 
+    total = producto.imagen.length;
+    indice = 0;
+
+    document.getElementById('modal2').classList.add('visible');
+
+    mostrar();
+
+}
+
+if (adelante && atras && carrusel && pista) {
+
+    adelante.addEventListener("click", () => {
+        if (total > 0) {
+        indice = (indice + 1) % total;
+        mostrar();
+        }
+    });
+
+    atras.addEventListener("click", () => {
+        if (total > 0) {
+        indice = (indice - 1 + total) % total;
+        mostrar();
+        }
+    });
+}
 
 function cerrarModal2() {
     document.getElementById('modal2').classList.remove('visible');
@@ -159,7 +197,7 @@ const botonCerrarModal2 = document.getElementById("cerrarModal2");
         botonCerrarModal2.addEventListener("click", cerrarModal2);
     }
 
-
+window.addEventListener('resize', mostrar);    
 
 
 

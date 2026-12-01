@@ -1,4 +1,8 @@
 /*------------------------------Formulario------------------------------*/
+.consulta {
+    margin-top: 4rem;
+}
+
 
 h3 {
     text-align: center;
@@ -178,9 +182,8 @@ table {
 .resenas {
     display:flex;
     overflow-x: hidden;
-    gap: 3rem;
+    gap: 2.05rem;
     width: 90%;
-    max-width: 100%;
     margin-inline: 2.8rem;
     scroll-behavior: smooth;
 }
@@ -200,15 +203,13 @@ h5 {
 .resena {
     font-size: 2.5vw;
     font-style: italic;
-    width: 30%;
+    flex: 0 0 calc(33.333% - 2rem);
     height: auto;
-    min-width: 32rem;
     border: 2px solid gainsboro;
     display: flex;
     flex-direction: column;
     padding: 1rem;
-    box-sizing: border-box;
-    
+    box-sizing: border-box; 
 }
 
 
@@ -216,7 +217,7 @@ h5 {
     font-size: 1.15rem;
 }
 
-/* agregado   AGREGAR EN MEDIA QUERIES*/  
+ 
 .foto_cliente {
     border-radius: 50% 50%;
     width: 27%;
@@ -232,14 +233,15 @@ h5 {
     height: 4rem;
     border: none;
     align-self: center;
+    cursor: pointer;
 }
 
 .atras {
-    margin-left: 2rem;
+    margin-left: 1.5rem;
 }
 
 .adelante {
-    margin-right: 2rem;
+    margin-right: 1.5rem;
 }
 
 
@@ -247,26 +249,22 @@ h5 {
 
 /*--------------------Media Queries Reseñas-------------------*/
 
+@media (max-width: 1440px) {
+    .resena {
+    flex: 0 0 calc(50% - 2rem);
+    }
+}
+
+
 @media (max-width: 992px) {
     .resenas {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: space-around;
-        align-items: center;
-        align-content: center;
-        width: 90%;
-        margin-top: 2rem;
+        margin-inline: 6rem;
+        gap: 0;
     }
 
     .resena {
-        width: 48%;
-        height: 100%;
+        flex: 0 0 calc(100%);
     }
-
-/*
-    .resena1, .resena2 {
-        margin-bottom: 2rem;
-    }*/
 
     h5 {
         font-size: 2.5rem;
@@ -275,47 +273,77 @@ h5 {
 
 @media (max-width: 768px) {
     .resenas {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        width: 88%;
-        margin-inline: auto;
+        margin-inline: 2.5rem;
     }
 
-    .resena {
-        width: 80%;
-        height: 100%;
-        font-size: 6vw;
-        }
+    .atras, .adelante {
+        width: 3rem;
+        height: 3.5rem;
+    }
+}
 
+@media (max-width: 600px) {
+    .resenas {
+        margin-inline: 1.8rem;
+    }
+
+    .estrellas {
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 1rem;
+    }
+
+    .texto {
+        text-align: center;
+    }
+
+    h5 {
+        font-size: 2.3rem;
+    }
+
+    .foto_cliente {
+        width: 40%;
+    }
 }
 
 @media (max-width: 480px) {
-    .resenas {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        width: 85%;
-        margin-top: 1rem;
-        margin-inline: auto;
+    .atras, .adelante {
+        width: 2rem;
+        height: 3.5rem;
     }
 
-    .resena {
-        width: 85%;
-        height: 100%;
-        font-size: 6vw;
-        margin-inline: auto;
+    .resenas {
+        margin-inline: 1.4rem;
     }
 
     h5 {
         font-size: 2rem;
     }
+
+    .atras {
+        margin-left: 1.45rem;
+    }
+
+    .adelante {
+        margin-right: 1.45rem;
+    }
 }
+
 @media (max-width: 360px) {
     h5 {
         font-size: 1.7rem;
+    }
+
+    .resenas {
+        margin-inline: 1.15rem;
+    }
+
+    .atras {
+        margin-left: 1.4rem;
+    }
+
+    .adelante {
+        margin-right: 1.4rem;
     }
 }
     

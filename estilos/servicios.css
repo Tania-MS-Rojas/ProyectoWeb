@@ -3,7 +3,7 @@
 .argumentacion {
     width: 100%;
     height: auto;
-    margin-top: 4rem;
+    margin-top: 7rem;
     margin-bottom: 6rem;
     text-align: center;
 }
@@ -24,6 +24,7 @@
         width: 80%;
         height: auto;
         margin-inline: auto;
+        margin-top: 6rem;
     }
 }
 
@@ -185,13 +186,14 @@
 
 .texto-reservar {
     margin-top: 1rem;
-    text-align: justify;
+    text-align: center;
 }
 
 .contactar {
     color: orangered;
     text-decoration: underline;
     font-size: 1.4rem;
+    padding-left: 0.7rem;
 }
 
 .whatsappVerde {
@@ -249,6 +251,10 @@ td {
         font-size: 1.1rem;
         padding: 0 0.6rem;
     }
+
+    .contactar {
+        font-size: 1.3rem;
+    }
 }
 
 @media (max-width: 768px) {
@@ -280,6 +286,13 @@ td {
         padding: 0 0.6rem;
     }
 
+    .texto-reservar {
+        margin-bottom: 3rem;
+    }
+
+    .contactar {
+        font-size: 1.2rem;
+    }
 }
 
 @media (max-width: 600px) {
@@ -294,6 +307,10 @@ td {
     
     td {
         font-size: 0.95rem;
+    }
+
+    .contactar {
+        font-size: 1.15rem;
     }
 }
 
@@ -320,5 +337,9 @@ td {
 
     .titulo_lista {
         text-align: center;
+    }
+
+    .contactar {
+        font-size: 1.1rem;
     }
 }

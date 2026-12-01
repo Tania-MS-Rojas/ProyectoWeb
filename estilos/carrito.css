@@ -6,6 +6,8 @@
     background-image: url('../imagenes/Portada_secciones2.png');
     background-size: cover;
     background-position: center 52%;
+    padding-left: 0;
+    padding-right: 4rem;
 }
 
 .carrito_icono {
@@ -21,10 +23,6 @@
     margin-left: 6rem;
 }
 
-.header_secciones {
-    padding-left: 0;
-    padding-right: 4rem;
-}
 
 .boton_oscuro {
     display: none;
@@ -33,6 +31,159 @@
 .div_oscuro {
     margin-top: 0;
 }
+
+/*--------------------Header Secciones Carrito----------------------*/
+
+@media (max-width: 1600px) {
+    .carrito_icono {
+        width: 10rem;
+        margin-top: 5rem;
+        margin-left: 7rem;
+    }
+
+    .carrito_titulo {
+        font-size: 3.2rem;
+        transform: translateY(1.5rem); 
+    }
+}
+
+@media (max-width: 1440px) {
+    .header_secciones {
+        height: 11rem;
+    }
+}
+
+@media (max-width: 1200px) {
+     .carrito_icono {
+        width: 8rem;;
+        margin-left: 5rem;
+    }
+
+    .carrito_titulo {
+        font-size: 2.9rem;
+        margin-left: 5rem; 
+    }
+}
+
+@media (max-width: 1024px) {
+     .carrito_icono {
+        width: 7rem;
+        margin-top: 4.5rem;
+        margin-left: 5rem;
+    }
+
+    .carrito_titulo {
+        font-size: 2.5rem;
+        margin-left: 3.5rem;
+        transform: translateY(1.1rem); 
+    }
+}
+
+@media (max-width: 850px) {
+    .header_secciones {
+        height: 10rem;
+    }
+
+     .carrito_icono {
+        width: 6rem;
+        margin-top: 4rem;
+        margin-left: 4rem;
+    }
+
+    .carrito_titulo {
+        font-size: 2.3rem;
+        margin-left: 3rem; 
+        transform: translateY(1rem)
+    }
+}
+
+@media (max-width: 768px) {
+    .header_secciones {
+        height: 9rem;
+    }
+
+     .carrito_icono {
+        width: 5rem;
+        margin-top: 3rem;
+        margin-left: 3rem;
+    }
+
+    .carrito_titulo {
+        font-size: 2rem;
+        margin-left: 2rem; 
+        transform: translateY(0.5rem)
+    }
+}
+
+@media (max-width: 600px) {
+    .header_secciones {
+        height: 8rem;
+    }
+
+     .carrito_icono {
+        width: 4rem;
+        margin-top: 2rem;
+        margin-left: 2rem;
+    }
+
+    .carrito_titulo {
+        font-size: 1.7rem;
+        margin-left: 1.5rem; 
+        transform: translateY(0.3rem)
+    }
+}
+
+@media (max-width: 480px) {
+    .header_secciones {
+        height: 7rem;
+    }
+
+     .carrito_icono {
+        width: 3rem;
+        margin-top: 1.5rem;
+        margin-left: 1.5rem;
+    }
+
+    .carrito_titulo {
+        font-size: 1.5rem;
+        margin-left: 1.3rem; 
+        transform: translateY(0rem)
+    }
+}
+
+@media (max-width: 420px) {
+    .header_secciones {
+        height: 6rem;
+    }
+
+     .carrito_icono {
+        width: 2.5rem;
+        margin-top: 2.3rem;
+        margin-left: 1.3rem;
+    }
+
+    .carrito_titulo {
+        font-size: 1.3rem;
+        margin-left: 1.1rem; 
+        transform: translateY(0.3rem)
+    }
+}
+
+@media (max-width: 360px) {
+    .header_secciones {
+        height: 5.5rem;
+    }
+
+     .carrito_icono {
+        width: 2.3rem;
+    }
+
+    .carrito_titulo {
+        font-size: 1.15rem;
+        margin-left: 1rem; 
+    }
+}
+
 
 
 /*--------------------Carrito------------------------------*/
@@ -121,7 +272,6 @@
     align-self: end;
     margin-top: 1.5rem;
     margin-right: 2rem;
-    margin-bottom: 4rem;
     font-family: 'Wittgenstein', sans-serif;
     color: rgb(82, 88, 88);
     font-size: 1.2rem;
@@ -135,9 +285,11 @@
     margin-bottom: 1rem;
 }
 
-.total h3 {
+.subtotal {
     color: orangered;
     padding-top: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid gainsboro;;
 }
 
 .opciones-envio input {
@@ -151,9 +303,8 @@
 h4 {
     font-family: 'Wittgenstein', sans-serif;
     color: rgb(82, 88, 88);
-    border-top: 1px solid gainsboro;
     margin: 1rem 0;
-    padding: 1.2rem 0 0.6rem 0;
+    padding: 0.6rem 0;
 }
 
 .total .boton {
@@ -163,6 +314,7 @@ h4 {
 
 .titulo-total {
     border-top: 1px solid gainsboro;
+    color: orangered;
 }
 
 .total-vacio {
@@ -171,4 +323,360 @@ h4 {
     text-align: center;
     margin-top: 7rem;
     margin-right: 3rem;
+}
+
+/*----------------------------------------Carrito y Carrito Total Media Queries------------------------------------------*/
+
+@media (max-width: 1600px) {
+    .tarjeta_carrito {
+        grid-template-columns: 0.5fr 1fr 1.5fr;
+    }
+
+     .imagen_carrito {
+        width: 45%;
+    }
+}
+
+@media (max-width: 1440px) {
+    .boton {
+        font-size: 1.05rem;
+    }
+
+    .nombre_producto {
+        font-size: 1.2rem;
+    }
+
+    .span1 {
+        font-size: 1.2rem;
+    }
+
+    .input_cantidad {
+        width: 55%;
+    }
+
+    .tacho {
+        font-size: 1.1rem;
+    }
+
+    .input_cantidad {
+        font-size: 0.8rem;
+    }
+
+    .subtotal {
+        font-size: 1.6rem;
+    }
+
+    .titulo-total {
+        font-size: 1.65rem;
+    }
+
+    .total {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 1200px) {
+    .productos-carrito {
+        gap: 1.5rem;
+    }
+
+    .boton {
+        font-size: 1.1rem;
+    }
+
+    .nombre_producto {
+        font-size: 1.1rem;
+    }
+
+    .span1 {
+        font-size: 1.15rem;
+    }
+
+    .input_cantidad {
+        width: 65%;
+    }
+
+    .tacho {
+        font-size: 1.15rem;
+    }
+
+    .subtotal {
+        font-size: 1.5rem;
+        padding-top: 0.7rem;
+    }
+
+    .titulo-total {
+        font-size: 1.55rem;
+    }
+
+    .total {
+        font-size: 1.05rem;
+    }
+
+    h4 {
+        padding-top: 0.5rem;
+        padding-bottom: 0.2rem;
+    }
+}
+
+@media (max-width: 1024px) {
+    .tarjeta_carrito {
+        grid-template-columns: 0.4fr 1fr 1.6fr;
+    }
+
+    .productos-carrito {
+        gap: 1.2rem;
+    }
+
+    .precio_cantidad {
+        margin-right: 0.3rem;
+    }
+
+    .boton {
+        font-size: 0.9rem;
+    }
+
+    .nombre_producto {
+        font-size: 1rem;
+    }
+
+    .span1 {
+        font-size: 1.05rem;
+    }
+
+    .tacho {
+        font-size: 1.05rem;
+        margin-left: 0.5rem;
+    }
+
+    .subtotal {
+        font-size: 1.4rem;
+    }
+
+    .titulo-total {
+        font-size: 1.45rem!;
+    }
+
+    .total {
+        font-size: 0.9rem;
+    }
+
+    .imagen_carrito {
+        width: 45%;
+    }
+}
+
+@media(max-width: 940px) {
+    .carrito-general {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: end;
+        gap: 0;
+    }
+
+    .total {
+        margin: 0 3rem 4rem 0;
+        border-top: none;
+    }
+
+    .columna_izquierda .boton {
+        margin-left: 2rem;
+    }
+
+    .columna_izquierda {
+        padding-bottom: 1rem;
+        border-bottom: 1px solid gainsboro;
+    }
+
+    .carrito-general:has(.no_productos) {
+        align-items: center;
+    }
+
+    .productos-carrito:has(.no_productos) {
+        border-right: none;
+    }
+
+    .no_productos {
+        font-size: 2rem;
+    }
+
+    .total-vacio {
+        font-size: 2.5rem;
+        margin-inline: auto;
+    }
+
+}
+
+@media(max-width: 768px) {
+    .boton {
+        font-size: 0.9rem;
+    }
+
+    .nombre_producto {
+        font-size: 1rem;
+    }
+
+    .span1 {
+        font-size: 1rem;
+    }
+
+    .tacho {
+        font-size: 0.9rem;
+    }
+
+    .input_cantidad {
+        width: 75%;
+    }
+
+    .columna_izquierda .boton {
+        margin-left: 1.7rem;
+    }
+
+    .subtotal {
+        font-size: 1.3rem;
+    }
+
+    .titulo-total {
+        font-size: 1.4rem!;
+    }
+
+    .total {
+        font-size: 0.9rem;
+        margin-right: 2rem;
+    }
+
+    .imagen_carrito {
+        width: 48%;
+    }
+}
+
+@media (max-width: 600px) {
+    .tarjeta_carrito {
+        grid-template-columns: 0.4fr 0.9fr 1.7fr;
+    }
+
+    .carrito-general {
+        align-items: center;
+    }
+
+    .total {
+        margin-right: 0;
+    }
+    .boton {
+        font-size: 0.87rem;
+    }
+
+    .columna_izquierda .boton {
+        margin-inline: auto 2.5rem;
+    }
+
+    .nombre_producto {
+        font-size: 0.95rem;
+    }
+
+    .span1 {
+        font-size: 0.95rem;
+    }
+
+    .input_cantidad {
+        font-size: 0.75rem;
+        margin-left: 0;
+    }
+
+    .subtotal {
+        font-size: 1.2rem;
+    }
+
+    .titulo-total {
+        font-size: 1.3rem!;
+    }
+
+    .total {
+        font-size: 0.88rem;
+    }
+
+    .imagen_carrito {
+        width: 50%;
+    }
+
+    h4 {
+        margin-inline: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .columna_izquierda .boton {
+        margin-inline: auto 1.8rem;
+    }
+
+    .nombre_producto {
+        font-size: 0.85rem;
+    }
+
+    .span1 {
+        font-size: 0.9rem;
+    }
+
+    .input_cantidad {
+        width: 85%;
+    }
+
+    .titulo-total {
+        font-size: 1.25rem;
+    }
+
+    .no_productos {
+        font-size: 1.5rem;
+    }
+
+    .total-vacio {
+        font-size: 2rem;
+        margin-top: 2rem;
+    }
+}
+
+@media (max-width: 420px) {
+    .columna_izquierda .boton {
+        margin-inline: auto 1.4rem;
+        font-size: 0.7rem;
+    }
+
+    .nombre_producto {
+        font-size: 0.85rem;
+    }
+
+    .span1 {
+        font-size: 0.9rem;
+    }
+
+    .input_cantidad {
+        width: 100%;
+    }
+
+    .tacho {
+        width: 60%;
+    }
+
+    .imagen_carrito {
+        width: 58%;
+    }
+
+    .subtotal {
+        font-size: 1.1rem;
+    }
+
+    .titulo-total {
+        font-size: 1.25rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .tarjeta_carrito {
+        grid-template-columns: 0.4fr 0.8fr 1.8fr;
+    }
+
+    .columna_izquierda .boton {
+        margin-inline: auto 1.1rem;
+    }
 }
